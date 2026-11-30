@@ -1,40 +1,63 @@
 {
-  "generated_at": "2026-11-29T14:16:24+00:00",
+  "generated_at": "2026-11-30T16:56:11+00:00",
   "window_days": 7,
-  "new_papers": 41,
-  "newly_discovered": 150,
+  "new_papers": 44,
+  "newly_discovered": 167,
   "theme_counts": {
-    "Biodiversity & ecology": 18,
-    "Conservation & management": 14,
+    "Biodiversity & ecology": 20,
+    "Conservation & management": 15,
+    "Fisheries & fauna": 15,
+    "Physiology & productivity": 15,
     "Climate & heat": 14,
-    "Fisheries & fauna": 14,
-    "Physiology & productivity": 14,
-    "Social & economic": 12,
+    "Restoration": 11,
+    "Social & economic": 11,
     "Water quality & nutrients": 11,
-    "Restoration": 9,
     "Blue carbon": 8,
-    "General seagrass science": 7,
-    "Biogeochemistry": 6,
-    "Pollution & contaminants": 5,
+    "Pollution & contaminants": 6,
+    "Biogeochemistry": 5,
+    "General seagrass science": 5,
     "Mapping & remote sensing": 4,
     "Microbiome & disease": 4,
-    "Genetics & genomics": 2
+    "Genetics & genomics": 3
   },
   "publisher_counts": {
-    "Other / independent": 5,
     "Elsevier": 5,
+    "Wiley": 4,
+    "Other / independent": 4,
     "European Organization for Nuclear Research": 3,
-    "Wiley": 3,
     "Springer Nature": 3,
     "Taylor & Francis": 3,
+    "Brawijaya University": 2,
+    "MDPI": 2,
     "Pensoft Publishers": 2,
-    "Multidisciplinary Digital Publishing Institute": 2,
-    "University of Edinburgh": 1,
-    "The University of Queensland": 1,
-    "Instituto Oceanográfico de Venezuela": 1,
-    "Centre pour la Communication Scientifique Directe": 1
+    "Figshare (United Kingdom)": 1,
+    "Multidisciplinary Digital Publishing Institute": 1,
+    "University of Edinburgh": 1
   },
   "top_papers": [
+    {
+      "uid": "10.21776/ub.jfmr.2026.010.03.9",
+      "title": "ASSESSMENT OF SEAGRASS MEADOW CONDITION IN THE BANDA SEA MARINE PROTECTED AREA",
+      "authors": [
+        "Imam Fauzi",
+        "Citra Satrya Utama Dewi",
+        "Esa Fajar Hidayat",
+        "Ivonne Milichristi Radjawane"
+      ],
+      "journal": "JFMR-Journal of Fisheries and Marine Research",
+      "publisher_group": "Brawijaya University",
+      "published_date": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.21776/ub.jfmr.2026.010.03.9",
+      "themes": [
+        "Biodiversity & ecology",
+        "Conservation & management",
+        "Fisheries & fauna"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
     {
       "uid": "10.3391/ai.2026.21.4.222109",
       "title": "Epibiont responses to a native and non-native foundation species across a gradient of intertidal stress",
@@ -83,6 +106,34 @@
       "why_it_matters": ""
     },
     {
+      "uid": "10.3390/plants15233742",
+      "title": "Coconut-Shell Biochar Promotes Seedling Growth and Sediment Organic Carbon Accumulation of the Tropical Seagrass Enhalus acoroides: A Laboratory Pilot Study",
+      "authors": [
+        "Yuzhou Huang",
+        "Shuo Yu",
+        "Zhenming Zheng",
+        "Lei Wang",
+        "Ping Wang",
+        "Peipei Liu",
+        "Fangchao Zhu",
+        "Siyi Yao",
+        "Lei Chen",
+        "Xi Xiao"
+      ],
+      "journal": "Plants",
+      "publisher_group": "MDPI",
+      "published_date": "2026-11-29",
+      "first_seen": "2026-11-30",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.3390/plants15233742",
+      "themes": [
+        "Physiology & productivity",
+        "Restoration"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
       "uid": "10.7488/era/8103",
       "title": "Tracing nutrient sensitivities in the Maldives: a multi-ecosystem approach from shore to reef",
       "authors": [
@@ -104,6 +155,31 @@
         "Pollution & contaminants",
         "Restoration",
         "Social & economic",
+        "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.1002/lno.70560",
+      "title": "Internal phosphorus gradients in seagrass track plant architecture across a seasonal cycle",
+      "authors": [
+        "Neta Soto",
+        "Gidon Winters",
+        "Neta Zchoot",
+        "Noa Naveh",
+        "Gilad Antler",
+        "Avner Gross"
+      ],
+      "journal": "Limnology and Oceanography",
+      "publisher_group": "Wiley",
+      "published_date": "2026-11-29",
+      "first_seen": "2026-11-30",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.1002/lno.70560",
+      "themes": [
+        "Biodiversity & ecology",
+        "Physiology & productivity",
         "Water quality & nutrients"
       ],
       "ai_summary": "",
@@ -201,83 +277,6 @@
       "url": "https://doi.org/10.1111/rec.70587",
       "themes": [
         "Restoration"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.1016/j.indic.2026.101538",
-      "title": "Unlocking spatial ecological assessment for tropical seagrass habitats using a new rapid assessment method (SEARAM)",
-      "authors": [
-        "Mathieu Pinault",
-        "Léo Broudic",
-        "Julien Wickel",
-        "Jean-Benoit Nicet",
-        "Fanny Kerninon",
-        "Katia Ballorain",
-        "Touria Bajjouk",
-        "Oriane Lepeigneul",
-        "Benjamin Bergerot",
-        "Jean-Benoît Nicet"
-      ],
-      "journal": "Environmental and Sustainability Indicators",
-      "publisher_group": "Elsevier",
-      "published_date": "2026-12-01",
-      "first_seen": "2026-09-20",
-      "discovery_type": "recently_indexed",
-      "url": "https://doi.org/10.1016/j.indic.2026.101538",
-      "themes": [
-        "Biodiversity & ecology",
-        "Blue carbon",
-        "Conservation & management",
-        "Fisheries & fauna",
-        "General seagrass science",
-        "Water quality & nutrients"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.70102/aeef/v4i4/af260414",
-      "title": "Seasonal Variation in Seagrass Epiphyte Communities and their Contribution to Coastal Primary Productivity",
-      "authors": [
-        "Jonas Keller",
-        "Sophie Wagner"
-      ],
-      "journal": "Aquatic Ecosystems and Environmental Frontiers",
-      "publisher_group": "Frontiers",
-      "published_date": "2026-12-30",
-      "first_seen": "2026-11-16",
-      "discovery_type": "recently_indexed",
-      "url": "https://doi.org/10.70102/aeef/v4i4/af260414",
-      "themes": [
-        "Biodiversity & ecology",
-        "Blue carbon",
-        "Climate & heat",
-        "Physiology & productivity",
-        "Water quality & nutrients"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "f2bb86923c0bfae3ef5f",
-      "title": "Estimación preliminar de stocks de carbono azul en biomasa de Thalassia testudinum K. D. Koenig, 1805 en la bahía de Mochima, Venezuela",
-      "authors": [
-        "Mayré Jiménez-Prieto",
-        "Junior De La Rosa-León",
-        "Sinatra Katerine Salazar"
-      ],
-      "journal": "Boletín del Instituto Oceanográfico de Venezuela",
-      "publisher_group": "Instituto Oceanográfico de Venezuela",
-      "published_date": "2026-11-23",
-      "first_seen": "2026-11-27",
-      "discovery_type": "new_publication",
-      "url": "https://iov-udo.com/revista/index.php/boletin57-1/article/view/798",
-      "themes": [
-        "Blue carbon",
-        "Climate & heat",
-        "Physiology & productivity"
       ],
       "ai_summary": "",
       "why_it_matters": ""
