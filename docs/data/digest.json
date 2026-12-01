@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-11-30T16:56:11+00:00",
+  "generated_at": "2026-12-01T23:53:29+00:00",
   "window_days": 7,
-  "new_papers": 44,
-  "newly_discovered": 167,
+  "new_papers": 50,
+  "newly_discovered": 184,
   "theme_counts": {
-    "Biodiversity & ecology": 20,
-    "Conservation & management": 15,
+    "Biodiversity & ecology": 23,
+    "Conservation & management": 16,
     "Fisheries & fauna": 15,
     "Physiology & productivity": 15,
-    "Climate & heat": 14,
-    "Restoration": 11,
-    "Social & economic": 11,
-    "Water quality & nutrients": 11,
+    "Climate & heat": 13,
+    "Water quality & nutrients": 13,
+    "Social & economic": 12,
+    "Restoration": 12,
     "Blue carbon": 8,
+    "General seagrass science": 8,
+    "Microbiome & disease": 6,
+    "Biogeochemistry": 6,
     "Pollution & contaminants": 6,
-    "Biogeochemistry": 5,
-    "General seagrass science": 5,
-    "Mapping & remote sensing": 4,
-    "Microbiome & disease": 4,
-    "Genetics & genomics": 3
+    "Mapping & remote sensing": 5,
+    "Genetics & genomics": 4
   },
   "publisher_counts": {
-    "Elsevier": 5,
-    "Wiley": 4,
-    "Other / independent": 4,
-    "European Organization for Nuclear Research": 3,
+    "Other / independent": 7,
+    "Elsevier": 7,
+    "European Organization for Nuclear Research": 4,
     "Springer Nature": 3,
+    "Multidisciplinary Digital Publishing Institute": 3,
+    "Wiley": 3,
     "Taylor & Francis": 3,
+    "Inter-Research": 2,
     "Brawijaya University": 2,
-    "MDPI": 2,
     "Pensoft Publishers": 2,
-    "Figshare (United Kingdom)": 1,
-    "Multidisciplinary Digital Publishing Institute": 1,
-    "University of Edinburgh": 1
+    "University of Mataram": 1,
+    "Figshare (United Kingdom)": 1
   },
   "top_papers": [
     {
@@ -42,6 +42,7 @@
         "Imam Fauzi",
         "Citra Satrya Utama Dewi",
         "Esa Fajar Hidayat",
+        "Ivonne M. Radjawane",
         "Ivonne Milichristi Radjawane"
       ],
       "journal": "JFMR-Journal of Fisheries and Marine Research",
@@ -115,13 +116,14 @@
         "Lei Wang",
         "Ping Wang",
         "Peipei Liu",
-        "Fangchao Zhu",
+        "Fang-Chao Zhu",
         "Siyi Yao",
         "Lei Chen",
-        "Xi Xiao"
+        "Xi Xiao",
+        "Fangchao Zhu"
       ],
       "journal": "Plants",
-      "publisher_group": "MDPI",
+      "publisher_group": "Multidisciplinary Digital Publishing Institute",
       "published_date": "2026-11-29",
       "first_seen": "2026-11-30",
       "discovery_type": "new_publication",
@@ -186,6 +188,30 @@
       "why_it_matters": ""
     },
     {
+      "uid": "10.18130/5kbh-mw84",
+      "title": "Sediment community contributions to a temperate eelgrass meadow",
+      "authors": [
+        "Luke D. Groff"
+      ],
+      "journal": "Libra",
+      "publisher_group": "Other / independent",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.18130/5kbh-mw84",
+      "themes": [
+        "Blue carbon",
+        "Fisheries & fauna",
+        "Biodiversity & ecology",
+        "Physiology & productivity",
+        "Microbiome & disease",
+        "Biogeochemistry",
+        "Social & economic"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
       "uid": "10.3897/biorisk.24.197767",
       "title": "Occurrence and polymer composition of anthropogenic microparticles in eelgrass, a gastropod grazer, and round goby from Varna Bay, the Black Sea",
       "authors": [
@@ -200,7 +226,15 @@
         "Anton Krastev",
         "Violin Raykov",
         "Petya Ivanova",
-        "Valentina Doncheva"
+        "Valentina Doncheva",
+        "E. Hineva",
+        "N. Dzhembekova",
+        "P. Ivanova",
+        "S. Mihova",
+        "V. Doncheva",
+        "M. Grandova",
+        "A. Krastev",
+        "V. Raykov"
       ],
       "journal": "BIORISK – Biodiversity and Ecosystem Risk Assessment",
       "publisher_group": "Pensoft Publishers",
@@ -252,31 +286,6 @@
       "url": "https://ges.rgo.ru/jour/article/view/4463",
       "themes": [
         "Mapping & remote sensing"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.1111/rec.70587",
-      "title": "A wake‐up call for seagrass seeds: germination triggers for Zostera restoration",
-      "authors": [
-        "Abigail Wookey",
-        "Richard K. F. Unsworth",
-        "Rhys A. Coleman",
-        "Emma Louise Jackson",
-        "Elise S. de Tourtoulon‐Adams",
-        "Emily Yates",
-        "Craig D. H. Sherman",
-        "Emma L. Jackson"
-      ],
-      "journal": "Restoration Ecology",
-      "publisher_group": "Wiley",
-      "published_date": "2026-11-26",
-      "first_seen": "2026-11-27",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1111/rec.70587",
-      "themes": [
-        "Restoration"
       ],
       "ai_summary": "",
       "why_it_matters": ""
