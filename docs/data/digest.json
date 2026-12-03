@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-01T23:53:29+00:00",
+  "generated_at": "2026-12-03T05:01:56+00:00",
   "window_days": 7,
-  "new_papers": 50,
-  "newly_discovered": 184,
+  "new_papers": 52,
+  "newly_discovered": 175,
   "theme_counts": {
     "Biodiversity & ecology": 23,
-    "Conservation & management": 16,
-    "Fisheries & fauna": 15,
-    "Physiology & productivity": 15,
-    "Climate & heat": 13,
-    "Water quality & nutrients": 13,
-    "Social & economic": 12,
-    "Restoration": 12,
-    "Blue carbon": 8,
+    "Conservation & management": 17,
+    "Fisheries & fauna": 16,
+    "Social & economic": 14,
+    "Restoration": 13,
+    "Climate & heat": 12,
+    "Water quality & nutrients": 12,
+    "Physiology & productivity": 10,
+    "Blue carbon": 9,
     "General seagrass science": 8,
-    "Microbiome & disease": 6,
-    "Biogeochemistry": 6,
-    "Pollution & contaminants": 6,
-    "Mapping & remote sensing": 5,
-    "Genetics & genomics": 4
+    "Mapping & remote sensing": 7,
+    "Microbiome & disease": 5,
+    "Genetics & genomics": 5,
+    "Pollution & contaminants": 5,
+    "Biogeochemistry": 3
   },
   "publisher_counts": {
-    "Other / independent": 7,
-    "Elsevier": 7,
-    "European Organization for Nuclear Research": 4,
-    "Springer Nature": 3,
+    "Other / independent": 8,
+    "Elsevier": 8,
+    "European Organization for Nuclear Research": 5,
     "Multidisciplinary Digital Publishing Institute": 3,
     "Wiley": 3,
     "Taylor & Francis": 3,
+    "Frontiers": 2,
+    "Figshare (United Kingdom)": 2,
     "Inter-Research": 2,
     "Brawijaya University": 2,
     "Pensoft Publishers": 2,
-    "University of Mataram": 1,
-    "Figshare (United Kingdom)": 1
+    "Copernicus": 1
   },
   "top_papers": [
     {
@@ -43,7 +43,10 @@
         "Citra Satrya Utama Dewi",
         "Esa Fajar Hidayat",
         "Ivonne M. Radjawane",
-        "Ivonne Milichristi Radjawane"
+        "Ivonne Milichristi Radjawane",
+        "C. S. U. Dewi",
+        "E. Hidayat",
+        "I. Radjawane"
       ],
       "journal": "JFMR-Journal of Fisheries and Marine Research",
       "publisher_group": "Brawijaya University",
@@ -55,29 +58,6 @@
         "Biodiversity & ecology",
         "Conservation & management",
         "Fisheries & fauna"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.3391/ai.2026.21.4.222109",
-      "title": "Epibiont responses to a native and non-native foundation species across a gradient of intertidal stress",
-      "authors": [
-        "S. Maria Garcia",
-        "Jennifer L. Ruesink",
-        "S. M. Garcia",
-        "J. Ruesink"
-      ],
-      "journal": "Aquatic Invasions",
-      "publisher_group": "Regional Euro-Asian Biological Invasions Centre (REABIC)",
-      "published_date": "2026-11-24",
-      "first_seen": "2026-11-24",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.3391/ai.2026.21.4.222109",
-      "themes": [
-        "Biodiversity & ecology",
-        "Fisheries & fauna",
-        "Physiology & productivity"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -120,7 +100,11 @@
         "Siyi Yao",
         "Lei Chen",
         "Xi Xiao",
-        "Fangchao Zhu"
+        "Fangchao Zhu",
+        "Yu-Zhou Huang",
+        "Zhe Zheng",
+        "Pei-Pei Liu",
+        "Si-Yi Yao"
       ],
       "journal": "Plants",
       "publisher_group": "Multidisciplinary Digital Publishing Institute",
@@ -171,7 +155,9 @@
         "Neta Zchoot",
         "Noa Naveh",
         "Gilad Antler",
-        "Avner Gross"
+        "Avner Gross",
+        "G. Winters",
+        "G. Antler"
       ],
       "journal": "Limnology and Oceanography",
       "publisher_group": "Wiley",
@@ -183,6 +169,30 @@
         "Biodiversity & ecology",
         "Physiology & productivity",
         "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.3389/fmars.2026.2020553",
+      "title": "Heat stress and hydrodynamic exchange shape wasting disease severity in seagrass meadows",
+      "authors": [
+        "Kylor Kerns",
+        "Karen J. McGlathery",
+        "Lillian R. Aoki",
+        "Peter Garneau",
+        "A. Randall Hughes"
+      ],
+      "journal": "Frontiers in Marine Science",
+      "publisher_group": "Frontiers",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-03",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.3389/fmars.2026.2020553",
+      "themes": [
+        "Biodiversity & ecology",
+        "Climate & heat",
+        "Microbiome & disease"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -200,12 +210,12 @@
       "discovery_type": "new_publication",
       "url": "https://doi.org/10.18130/5kbh-mw84",
       "themes": [
+        "Biodiversity & ecology",
+        "Biogeochemistry",
         "Blue carbon",
         "Fisheries & fauna",
-        "Biodiversity & ecology",
-        "Physiology & productivity",
         "Microbiome & disease",
-        "Biogeochemistry",
+        "Physiology & productivity",
         "Social & economic"
       ],
       "ai_summary": "",
@@ -250,25 +260,6 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.12714/egejfas.43.4.14",
-      "title": "Interannual variability in Posidonia oceanica gene expression across contrasting marine heatwave conditions",
-      "authors": [
-        "Esra Öztürk"
-      ],
-      "journal": "Ege Journal of Fisheries and Aquatic Sciences",
-      "publisher_group": "Ege University",
-      "published_date": "2026-11-25",
-      "first_seen": "2026-11-25",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.12714/egejfas.43.4.14",
-      "themes": [
-        "Climate & heat",
-        "Physiology & productivity"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
       "uid": "13d83b41bf327d23805b",
       "title": "Seagrasses (Zosteraceae And Ruppiaceae) In Russia: Distribution, Diversity, Prospects For Further Research",
       "authors": [
@@ -286,6 +277,37 @@
       "url": "https://ges.rgo.ru/jour/article/view/4463",
       "themes": [
         "Mapping & remote sensing"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.1111/rec.70587",
+      "title": "A wake‐up call for seagrass seeds: germination triggers for Zostera restoration",
+      "authors": [
+        "Abigail Wookey",
+        "Richard K. F. Unsworth",
+        "Rhys A. Coleman",
+        "Emma Louise Jackson",
+        "Elise S. de Tourtoulon‐Adams",
+        "Emily Yates",
+        "Craig D. H. Sherman",
+        "Emma L. Jackson",
+        "A. Wookey",
+        "R. Unsworth",
+        "R. Coleman",
+        "Elise S. de Tourtoulon-Adams",
+        "E. Yates",
+        "C. D. Sherman"
+      ],
+      "journal": "Restoration Ecology",
+      "publisher_group": "Wiley",
+      "published_date": "2026-11-26",
+      "first_seen": "2026-11-27",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.1111/rec.70587",
+      "themes": [
+        "Restoration"
       ],
       "ai_summary": "",
       "why_it_matters": ""
