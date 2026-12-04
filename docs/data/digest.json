@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-03T05:01:56+00:00",
+  "generated_at": "2026-12-04T05:57:51+00:00",
   "window_days": 7,
-  "new_papers": 52,
-  "newly_discovered": 175,
+  "new_papers": 56,
+  "newly_discovered": 177,
   "theme_counts": {
-    "Biodiversity & ecology": 23,
-    "Conservation & management": 17,
+    "Biodiversity & ecology": 24,
+    "Conservation & management": 20,
     "Fisheries & fauna": 16,
-    "Social & economic": 14,
-    "Restoration": 13,
-    "Climate & heat": 12,
-    "Water quality & nutrients": 12,
-    "Physiology & productivity": 10,
-    "Blue carbon": 9,
-    "General seagrass science": 8,
-    "Mapping & remote sensing": 7,
-    "Microbiome & disease": 5,
-    "Genetics & genomics": 5,
-    "Pollution & contaminants": 5,
-    "Biogeochemistry": 3
+    "Climate & heat": 14,
+    "Restoration": 14,
+    "Water quality & nutrients": 13,
+    "Blue carbon": 12,
+    "Physiology & productivity": 12,
+    "Social & economic": 12,
+    "Mapping & remote sensing": 9,
+    "General seagrass science": 9,
+    "Genetics & genomics": 4,
+    "Microbiome & disease": 4,
+    "Biogeochemistry": 3,
+    "Pollution & contaminants": 3
   },
   "publisher_counts": {
-    "Other / independent": 8,
-    "Elsevier": 8,
+    "Other / independent": 10,
+    "Elsevier": 10,
+    "Wiley": 5,
     "European Organization for Nuclear Research": 5,
-    "Multidisciplinary Digital Publishing Institute": 3,
-    "Wiley": 3,
     "Taylor & Francis": 3,
+    "Copernicus": 2,
     "Frontiers": 2,
     "Figshare (United Kingdom)": 2,
-    "Inter-Research": 2,
     "Brawijaya University": 2,
-    "Pensoft Publishers": 2,
-    "Copernicus": 1
+    "Multidisciplinary Digital Publishing Institute": 2,
+    "University of California San Diego": 1,
+    "Central University of Venezuela": 1
   },
   "top_papers": [
     {
@@ -57,30 +57,6 @@
       "themes": [
         "Biodiversity & ecology",
         "Conservation & management",
-        "Fisheries & fauna"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.3354/meps15303",
-      "title": "Co-occurring seagrass and macroalgae foundation species differentially support fauna through multiple pathways",
-      "authors": [
-        "Adam Ross Searles",
-        "Laura K. Reynolds",
-        "Charles William Martin",
-        "Adam R. Searles",
-        "L. Reynolds",
-        "Charles W. Martin"
-      ],
-      "journal": "Marine Ecology Progress Series",
-      "publisher_group": "Inter-Research",
-      "published_date": "2026-11-26",
-      "first_seen": "2026-09-08",
-      "discovery_type": "recently_indexed",
-      "url": "https://doi.org/10.3354/meps15303",
-      "themes": [
-        "Biodiversity & ecology",
         "Fisheries & fauna"
       ],
       "ai_summary": "",
@@ -120,33 +96,6 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.7488/era/8103",
-      "title": "Tracing nutrient sensitivities in the Maldives: a multi-ecosystem approach from shore to reef",
-      "authors": [
-        "Jessica Arnull"
-      ],
-      "journal": "Edinburgh Research Archive (University of Edinburgh)",
-      "publisher_group": "University of Edinburgh",
-      "published_date": "2026-11-26",
-      "first_seen": "2026-11-27",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.7488/era/8103",
-      "themes": [
-        "Biodiversity & ecology",
-        "Biogeochemistry",
-        "Climate & heat",
-        "Conservation & management",
-        "Fisheries & fauna",
-        "Physiology & productivity",
-        "Pollution & contaminants",
-        "Restoration",
-        "Social & economic",
-        "Water quality & nutrients"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
       "uid": "10.1002/lno.70560",
       "title": "Internal phosphorus gradients in seagrass track plant architecture across a seasonal cycle",
       "authors": [
@@ -181,7 +130,8 @@
         "Karen J. McGlathery",
         "Lillian R. Aoki",
         "Peter Garneau",
-        "A. Randall Hughes"
+        "A. Randall Hughes",
+        "Anne Randall Hughes"
       ],
       "journal": "Frontiers in Marine Science",
       "publisher_group": "Frontiers",
@@ -222,44 +172,6 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.3897/biorisk.24.197767",
-      "title": "Occurrence and polymer composition of anthropogenic microparticles in eelgrass, a gastropod grazer, and round goby from Varna Bay, the Black Sea",
-      "authors": [
-        "Elitsa Hineva",
-        "Selen Kyazim",
-        "Nina Dzhembekova",
-        "Petya Pavlova Ivanova",
-        "Svetlana Mihova",
-        "Valentina G. Doncheva",
-        "Valentin Panayotov",
-        "Maria Grandova",
-        "Anton Krastev",
-        "Violin Raykov",
-        "Petya Ivanova",
-        "Valentina Doncheva",
-        "E. Hineva",
-        "N. Dzhembekova",
-        "P. Ivanova",
-        "S. Mihova",
-        "V. Doncheva",
-        "M. Grandova",
-        "A. Krastev",
-        "V. Raykov"
-      ],
-      "journal": "BIORISK – Biodiversity and Ecosystem Risk Assessment",
-      "publisher_group": "Pensoft Publishers",
-      "published_date": "2026-11-26",
-      "first_seen": "2026-11-26",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.3897/biorisk.24.197767",
-      "themes": [
-        "Biodiversity & ecology",
-        "Pollution & contaminants"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
       "uid": "13d83b41bf327d23805b",
       "title": "Seagrasses (Zosteraceae And Ruppiaceae) In Russia: Distribution, Diversity, Prospects For Further Research",
       "authors": [
@@ -282,32 +194,118 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.1111/rec.70587",
-      "title": "A wake‐up call for seagrass seeds: germination triggers for Zostera restoration",
+      "uid": "10.1016/j.indic.2026.101538",
+      "title": "Unlocking spatial ecological assessment for tropical seagrass habitats using a new rapid assessment method (SEARAM)",
       "authors": [
-        "Abigail Wookey",
-        "Richard K. F. Unsworth",
-        "Rhys A. Coleman",
-        "Emma Louise Jackson",
-        "Elise S. de Tourtoulon‐Adams",
-        "Emily Yates",
-        "Craig D. H. Sherman",
-        "Emma L. Jackson",
-        "A. Wookey",
-        "R. Unsworth",
-        "R. Coleman",
-        "Elise S. de Tourtoulon-Adams",
-        "E. Yates",
-        "C. D. Sherman"
+        "Mathieu Pinault",
+        "Léo Broudic",
+        "Julien Wickel",
+        "Jean-Benoit Nicet",
+        "Fanny Kerninon",
+        "Katia Ballorain",
+        "Touria Bajjouk",
+        "Oriane Lepeigneul",
+        "Benjamin Bergerot",
+        "Jean-Benoît Nicet",
+        "M. Pinault",
+        "L. Broudic",
+        "J. Wickel",
+        "J. Nicet",
+        "F. Kerninon",
+        "K. Ballorain",
+        "T. Bajjouk",
+        "B. Bergerot"
       ],
-      "journal": "Restoration Ecology",
-      "publisher_group": "Wiley",
-      "published_date": "2026-11-26",
-      "first_seen": "2026-11-27",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1111/rec.70587",
+      "journal": "Environmental and Sustainability Indicators",
+      "publisher_group": "Elsevier",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-09-20",
+      "discovery_type": "recently_indexed",
+      "url": "https://doi.org/10.1016/j.indic.2026.101538",
       "themes": [
+        "Biodiversity & ecology",
+        "Blue carbon",
+        "Conservation & management",
+        "Fisheries & fauna",
+        "General seagrass science",
+        "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.70102/aeef/v4i4/af260414",
+      "title": "Seasonal Variation in Seagrass Epiphyte Communities and their Contribution to Coastal Primary Productivity",
+      "authors": [
+        "Jonas Keller",
+        "Sophie Wagner"
+      ],
+      "journal": "Aquatic Ecosystems and Environmental Frontiers",
+      "publisher_group": "Frontiers",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-11-16",
+      "discovery_type": "recently_indexed",
+      "url": "https://doi.org/10.70102/aeef/v4i4/af260414",
+      "themes": [
+        "Biodiversity & ecology",
+        "Blue carbon",
+        "Climate & heat",
+        "Physiology & productivity",
+        "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.1002/aqc.70533",
+      "title": "Sedimentary Organic Carbon Restoration in Abandoned Bivalve Farms via Seagrass Recolonisation: A Case Study From the Ria Formosa Lagoon",
+      "authors": [
+        "Carmen B. de los Santos",
+        "Marta Román",
+        "Carlotta Paone",
+        "Celia Olabarria",
+        "Rui Santos"
+      ],
+      "journal": "Aquatic Conservation: Marine and Freshwater Ecosystems",
+      "publisher_group": "Wiley",
+      "published_date": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.1002/aqc.70533",
+      "themes": [
+        "Blue carbon",
+        "Climate & heat",
+        "Conservation & management",
         "Restoration"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.3390/jmse14232320",
+      "title": "Sulfidic Patch Formation by Macroalgal Blooms Impairs Seagrass Photosynthesis in the Gulf of Aqaba, Red Sea",
+      "authors": [
+        "Neta Soto",
+        "Irina Zweig",
+        "Maayan Mazal Malul",
+        "Gilad Antler",
+        "Soto N",
+        "Malul MM",
+        "Antler G"
+      ],
+      "journal": "Journal of Marine Science and Engineering",
+      "publisher_group": "MDPI",
+      "published_date": "2026-12-03",
+      "first_seen": "2026-08-22",
+      "discovery_type": "baseline",
+      "url": "https://doi.org/10.3390/jmse14232320",
+      "themes": [
+        "Biodiversity & ecology",
+        "Biogeochemistry",
+        "Conservation & management",
+        "Microbiome & disease",
+        "Physiology & productivity",
+        "Water quality & nutrients"
       ],
       "ai_summary": "",
       "why_it_matters": ""
