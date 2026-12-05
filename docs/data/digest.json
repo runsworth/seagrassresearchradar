@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-04T05:57:51+00:00",
+  "generated_at": "2026-12-05T14:23:12+00:00",
   "window_days": 7,
-  "new_papers": 56,
-  "newly_discovered": 177,
+  "new_papers": 67,
+  "newly_discovered": 185,
   "theme_counts": {
-    "Biodiversity & ecology": 24,
-    "Conservation & management": 20,
-    "Fisheries & fauna": 16,
-    "Climate & heat": 14,
-    "Restoration": 14,
-    "Water quality & nutrients": 13,
-    "Blue carbon": 12,
-    "Physiology & productivity": 12,
+    "Biodiversity & ecology": 28,
+    "Conservation & management": 24,
+    "Physiology & productivity": 18,
+    "Climate & heat": 18,
+    "Fisheries & fauna": 17,
+    "Water quality & nutrients": 15,
+    "Restoration": 15,
+    "Blue carbon": 14,
     "Social & economic": 12,
-    "Mapping & remote sensing": 9,
-    "General seagrass science": 9,
-    "Genetics & genomics": 4,
+    "General seagrass science": 10,
+    "Mapping & remote sensing": 10,
+    "Genetics & genomics": 5,
+    "Biogeochemistry": 4,
     "Microbiome & disease": 4,
-    "Biogeochemistry": 3,
     "Pollution & contaminants": 3
   },
   "publisher_counts": {
-    "Other / independent": 10,
-    "Elsevier": 10,
+    "Elsevier": 12,
+    "Other / independent": 11,
+    "European Organization for Nuclear Research": 8,
     "Wiley": 5,
-    "European Organization for Nuclear Research": 5,
+    "Figshare (United Kingdom)": 3,
+    "Frontiers": 3,
     "Taylor & Francis": 3,
+    "Science, Technology, and Education Care": 2,
     "Copernicus": 2,
-    "Frontiers": 2,
-    "Figshare (United Kingdom)": 2,
     "Brawijaya University": 2,
     "Multidisciplinary Digital Publishing Institute": 2,
-    "University of California San Diego": 1,
-    "Central University of Venezuela": 1
+    "Edith Cowan University": 1
   },
   "top_papers": [
     {
@@ -58,6 +58,51 @@
         "Biodiversity & ecology",
         "Conservation & management",
         "Fisheries & fauna"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.1016/j.envres.2026.126348",
+      "title": "Anthropogenic pressure and depositional context shape sediment organic carbon storage and potential stability in intertidal seagrass meadows.",
+      "authors": [
+        "Yue S",
+        "Suonan Z",
+        "Zhang Y",
+        "Zhang F",
+        "Wang X",
+        "Kim SH",
+        "Liu M",
+        "Yuan Y",
+        "Xu S",
+        "Zhang X",
+        "Zhou Y",
+        "Lee KS",
+        "Shidong Yue",
+        "Zhaxi Suonan",
+        "Yu Zhang",
+        "Fei Zhang",
+        "Xinhua Wang",
+        "Seung Hyeon Kim",
+        "Mingjie Liu",
+        "Yuan Yuan",
+        "Shaochun Xu",
+        "Xiaomei Zhang",
+        "Zhou Yi",
+        "Kun‐Seop Lee",
+        "Yi Zhou",
+        "Kun-Seop Lee"
+      ],
+      "journal": "Environmental research",
+      "publisher_group": "Elsevier",
+      "published_date": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.1016/j.envres.2026.126348",
+      "themes": [
+        "Blue carbon",
+        "Climate & heat",
+        "Physiology & productivity"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -172,6 +217,49 @@
       "why_it_matters": ""
     },
     {
+      "uid": "10.61761/seamas.4.1.76-84",
+      "title": "Analysis of Periphyton Abundance in Seagrass Leaves of Thalassia hemprichii on Nirwana Beach, Padang City, West Sumatra",
+      "authors": [
+        "Zulkifli Zulkifli",
+        "Sofyan Husein Siregar",
+        "Aldo Fernando"
+      ],
+      "journal": "South East Asian Marine Sciences Journal",
+      "publisher_group": "Science, Technology, and Education Care",
+      "published_date": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.61761/seamas.4.1.76-84",
+      "themes": [
+        "Fisheries & fauna",
+        "Physiology & productivity"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.61761/seamas.4.1.43-50",
+      "title": "Biomass and Carbon Storage in Thalassia hemprichii Seagrass on Nirwana Beach, West Sumatra Province",
+      "authors": [
+        "Fahza Khinayah Afifah",
+        "Zulkifli Zulkifli",
+        "Bintal Amin"
+      ],
+      "journal": "South East Asian Marine Sciences Journal",
+      "publisher_group": "Science, Technology, and Education Care",
+      "published_date": "2026-12-03",
+      "first_seen": "2026-12-05",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.61761/seamas.4.1.43-50",
+      "themes": [
+        "Blue carbon",
+        "Physiology & productivity",
+        "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
       "uid": "13d83b41bf327d23805b",
       "title": "Seagrasses (Zosteraceae And Ruppiaceae) In Russia: Distribution, Diversity, Prospects For Further Research",
       "authors": [
@@ -228,83 +316,6 @@
         "Conservation & management",
         "Fisheries & fauna",
         "General seagrass science",
-        "Water quality & nutrients"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.70102/aeef/v4i4/af260414",
-      "title": "Seasonal Variation in Seagrass Epiphyte Communities and their Contribution to Coastal Primary Productivity",
-      "authors": [
-        "Jonas Keller",
-        "Sophie Wagner"
-      ],
-      "journal": "Aquatic Ecosystems and Environmental Frontiers",
-      "publisher_group": "Frontiers",
-      "published_date": "2026-12-30",
-      "first_seen": "2026-11-16",
-      "discovery_type": "recently_indexed",
-      "url": "https://doi.org/10.70102/aeef/v4i4/af260414",
-      "themes": [
-        "Biodiversity & ecology",
-        "Blue carbon",
-        "Climate & heat",
-        "Physiology & productivity",
-        "Water quality & nutrients"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.1002/aqc.70533",
-      "title": "Sedimentary Organic Carbon Restoration in Abandoned Bivalve Farms via Seagrass Recolonisation: A Case Study From the Ria Formosa Lagoon",
-      "authors": [
-        "Carmen B. de los Santos",
-        "Marta Román",
-        "Carlotta Paone",
-        "Celia Olabarria",
-        "Rui Santos"
-      ],
-      "journal": "Aquatic Conservation: Marine and Freshwater Ecosystems",
-      "publisher_group": "Wiley",
-      "published_date": "2026-12-03",
-      "first_seen": "2026-12-04",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1002/aqc.70533",
-      "themes": [
-        "Blue carbon",
-        "Climate & heat",
-        "Conservation & management",
-        "Restoration"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.3390/jmse14232320",
-      "title": "Sulfidic Patch Formation by Macroalgal Blooms Impairs Seagrass Photosynthesis in the Gulf of Aqaba, Red Sea",
-      "authors": [
-        "Neta Soto",
-        "Irina Zweig",
-        "Maayan Mazal Malul",
-        "Gilad Antler",
-        "Soto N",
-        "Malul MM",
-        "Antler G"
-      ],
-      "journal": "Journal of Marine Science and Engineering",
-      "publisher_group": "MDPI",
-      "published_date": "2026-12-03",
-      "first_seen": "2026-08-22",
-      "discovery_type": "baseline",
-      "url": "https://doi.org/10.3390/jmse14232320",
-      "themes": [
-        "Biodiversity & ecology",
-        "Biogeochemistry",
-        "Conservation & management",
-        "Microbiome & disease",
-        "Physiology & productivity",
         "Water quality & nutrients"
       ],
       "ai_summary": "",
