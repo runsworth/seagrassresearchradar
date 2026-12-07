@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-06T14:26:04+00:00",
+  "generated_at": "2026-12-07T17:00:58+00:00",
   "window_days": 7,
-  "new_papers": 63,
-  "newly_discovered": 174,
+  "new_papers": 69,
+  "newly_discovered": 178,
   "theme_counts": {
+    "Conservation & management": 28,
     "Biodiversity & ecology": 25,
-    "Conservation & management": 23,
-    "Fisheries & fauna": 17,
+    "Fisheries & fauna": 18,
     "Climate & heat": 17,
+    "Blue carbon": 16,
     "Physiology & productivity": 16,
-    "Water quality & nutrients": 14,
+    "Mapping & remote sensing": 14,
     "Restoration": 14,
-    "Blue carbon": 13,
-    "Social & economic": 11,
+    "Water quality & nutrients": 14,
+    "Social & economic": 13,
     "General seagrass science": 10,
-    "Mapping & remote sensing": 10,
-    "Genetics & genomics": 5,
+    "Microbiome & disease": 6,
     "Biogeochemistry": 4,
-    "Microbiome & disease": 4,
+    "Genetics & genomics": 4,
     "Pollution & contaminants": 3
   },
   "publisher_counts": {
-    "Elsevier": 11,
+    "Elsevier": 14,
     "Other / independent": 11,
     "European Organization for Nuclear Research": 7,
-    "Wiley": 4,
-    "Figshare (United Kingdom)": 3,
-    "Frontiers": 3,
+    "Frontiers": 4,
+    "Wiley": 3,
     "Taylor & Francis": 3,
+    "MDPI": 2,
+    "Springer Nature": 2,
+    "IOP Publishing": 2,
     "Science, Technology, and Education Care": 2,
-    "Copernicus": 2,
-    "Brawijaya University": 2,
-    "Multidisciplinary Digital Publishing Institute": 2,
-    "Edith Cowan University": 1
+    "Figshare (United Kingdom)": 2,
+    "Copernicus": 2
   },
   "top_papers": [
     {
@@ -112,66 +112,6 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.3390/plants15233742",
-      "title": "Coconut-Shell Biochar Promotes Seedling Growth and Sediment Organic Carbon Accumulation of the Tropical Seagrass Enhalus acoroides: A Laboratory Pilot Study",
-      "authors": [
-        "Yuzhou Huang",
-        "Shuo Yu",
-        "Zhenming Zheng",
-        "Lei Wang",
-        "Ping Wang",
-        "Peipei Liu",
-        "Fang-Chao Zhu",
-        "Siyi Yao",
-        "Lei Chen",
-        "Xi Xiao",
-        "Fangchao Zhu",
-        "Yu-Zhou Huang",
-        "Zhe Zheng",
-        "Pei-Pei Liu",
-        "Si-Yi Yao"
-      ],
-      "journal": "Plants",
-      "publisher_group": "Multidisciplinary Digital Publishing Institute",
-      "published_date": "2026-11-29",
-      "first_seen": "2026-11-30",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.3390/plants15233742",
-      "themes": [
-        "Physiology & productivity",
-        "Restoration"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.1002/lno.70560",
-      "title": "Internal phosphorus gradients in seagrass track plant architecture across a seasonal cycle",
-      "authors": [
-        "Neta Soto",
-        "Gidon Winters",
-        "Neta Zchoot",
-        "Noa Naveh",
-        "Gilad Antler",
-        "Avner Gross",
-        "G. Winters",
-        "G. Antler"
-      ],
-      "journal": "Limnology and Oceanography",
-      "publisher_group": "Wiley",
-      "published_date": "2026-11-29",
-      "first_seen": "2026-11-30",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1002/lno.70560",
-      "themes": [
-        "Biodiversity & ecology",
-        "Physiology & productivity",
-        "Water quality & nutrients"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
       "uid": "10.3389/fmars.2026.2020553",
       "title": "Heat stress and hydrodynamic exchange shape wasting disease severity in seagrass meadows",
       "authors": [
@@ -229,7 +169,9 @@
       "authors": [
         "Zulkifli Zulkifli",
         "Sofyan Husein Siregar",
-        "Aldo Fernando"
+        "Aldo Fernando",
+        "Z. Zulkifli",
+        "S. H. Siregar"
       ],
       "journal": "South East Asian Marine Sciences Journal",
       "publisher_group": "Science, Technology, and Education Care",
@@ -250,7 +192,8 @@
       "authors": [
         "Fahza Khinayah Afifah",
         "Zulkifli Zulkifli",
-        "Bintal Amin"
+        "Bintal Amin",
+        "Z. Zulkifli"
       ],
       "journal": "South East Asian Marine Sciences Journal",
       "publisher_group": "Science, Technology, and Education Care",
@@ -323,6 +266,59 @@
         "Conservation & management",
         "Fisheries & fauna",
         "General seagrass science",
+        "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.1016/j.rsma.2026.105756",
+      "title": "Distance to the coast explains inorganic, but not organic, carbon stocks of a tropical seagrass meadow in the southern Gulf of Mexico",
+      "authors": [
+        "Pauline Santana-Pérez",
+        "Bruno Manuel Chávez-Vergara",
+        "Daniel Pech",
+        "Ángel Eliezer Bravo-Monzón",
+        "Virginia Santana-Pérez",
+        "María José Chan-Sólis",
+        "Cristina Montiel-González",
+        "Bruno Chávez-Vergara",
+        "Angel E. Bravo-Monzón",
+        "B. Chávez-Vergara",
+        "D. Pech",
+        "Á. E. Bravo-Monzón",
+        "María José Chan-Solís"
+      ],
+      "journal": "Regional Studies in Marine Science",
+      "publisher_group": "Elsevier",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-04",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.1016/j.rsma.2026.105756",
+      "themes": [
+        "Blue carbon"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.70102/aeef/v4i4/af260414",
+      "title": "Seasonal Variation in Seagrass Epiphyte Communities and their Contribution to Coastal Primary Productivity",
+      "authors": [
+        "Jonas Keller",
+        "Sophie Wagner"
+      ],
+      "journal": "Aquatic Ecosystems and Environmental Frontiers",
+      "publisher_group": "Frontiers",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-11-16",
+      "discovery_type": "recently_indexed",
+      "url": "https://doi.org/10.70102/aeef/v4i4/af260414",
+      "themes": [
+        "Biodiversity & ecology",
+        "Blue carbon",
+        "Climate & heat",
+        "Physiology & productivity",
         "Water quality & nutrients"
       ],
       "ai_summary": "",
