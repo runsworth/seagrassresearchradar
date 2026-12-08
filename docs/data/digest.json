@@ -1,67 +1,40 @@
 {
-  "generated_at": "2026-12-07T17:00:58+00:00",
+  "generated_at": "2026-12-08T16:43:51+00:00",
   "window_days": 7,
-  "new_papers": 69,
-  "newly_discovered": 178,
+  "new_papers": 68,
+  "newly_discovered": 182,
   "theme_counts": {
-    "Conservation & management": 28,
-    "Biodiversity & ecology": 25,
-    "Fisheries & fauna": 18,
-    "Climate & heat": 17,
-    "Blue carbon": 16,
-    "Physiology & productivity": 16,
+    "Biodiversity & ecology": 27,
+    "Conservation & management": 27,
+    "Climate & heat": 19,
+    "Fisheries & fauna": 19,
+    "Blue carbon": 17,
+    "Physiology & productivity": 17,
+    "Water quality & nutrients": 16,
+    "Restoration": 15,
     "Mapping & remote sensing": 14,
-    "Restoration": 14,
-    "Water quality & nutrients": 14,
     "Social & economic": 13,
-    "General seagrass science": 10,
-    "Microbiome & disease": 6,
+    "General seagrass science": 9,
+    "Microbiome & disease": 7,
     "Biogeochemistry": 4,
     "Genetics & genomics": 4,
-    "Pollution & contaminants": 3
+    "Pollution & contaminants": 2
   },
   "publisher_counts": {
     "Elsevier": 14,
-    "Other / independent": 11,
+    "Other / independent": 10,
     "European Organization for Nuclear Research": 7,
+    "Taylor & Francis": 4,
     "Frontiers": 4,
+    "Springer Nature": 3,
     "Wiley": 3,
-    "Taylor & Francis": 3,
-    "MDPI": 2,
-    "Springer Nature": 2,
+    "Multidisciplinary Digital Publishing Institute": 2,
     "IOP Publishing": 2,
     "Science, Technology, and Education Care": 2,
     "Figshare (United Kingdom)": 2,
     "Copernicus": 2
   },
   "top_papers": [
-    {
-      "uid": "10.21776/ub.jfmr.2026.010.03.9",
-      "title": "ASSESSMENT OF SEAGRASS MEADOW CONDITION IN THE BANDA SEA MARINE PROTECTED AREA",
-      "authors": [
-        "Imam Fauzi",
-        "Citra Satrya Utama Dewi",
-        "Esa Fajar Hidayat",
-        "Ivonne M. Radjawane",
-        "Ivonne Milichristi Radjawane",
-        "C. S. U. Dewi",
-        "E. Hidayat",
-        "I. Radjawane"
-      ],
-      "journal": "JFMR-Journal of Fisheries and Marine Research",
-      "publisher_group": "Brawijaya University",
-      "published_date": "2026-11-30",
-      "first_seen": "2026-11-30",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.21776/ub.jfmr.2026.010.03.9",
-      "themes": [
-        "Biodiversity & ecology",
-        "Conservation & management",
-        "Fisheries & fauna"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
     {
       "uid": "10.1016/j.envres.2026.126348",
       "title": "Anthropogenic pressure and depositional context shape sediment organic carbon storage and potential stability in intertidal seagrass meadows.",
@@ -106,6 +79,29 @@
       "themes": [
         "Blue carbon",
         "Climate & heat",
+        "Physiology & productivity"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.13025/30683",
+      "title": "Optimising seagrass restoration in Ireland: integrating cultivation, transplantation, ecological monitoring and seed-based approaches",
+      "authors": [
+        "Olivia Philo"
+      ],
+      "journal": "Research Repository UCD (University College Dublin)",
+      "publisher_group": "University College Dublin",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-08",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.13025/30683",
+      "themes": [
+        "Restoration",
+        "Climate & heat",
+        "Blue carbon",
+        "Biodiversity & ecology",
+        "Water quality & nutrients",
         "Physiology & productivity"
       ],
       "ai_summary": "",
