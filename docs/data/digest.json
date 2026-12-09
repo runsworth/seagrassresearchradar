@@ -1,38 +1,36 @@
 {
-  "generated_at": "2026-12-08T16:43:51+00:00",
+  "generated_at": "2026-12-09T18:58:40+00:00",
   "window_days": 7,
-  "new_papers": 68,
-  "newly_discovered": 182,
+  "new_papers": 38,
+  "newly_discovered": 190,
   "theme_counts": {
-    "Biodiversity & ecology": 27,
-    "Conservation & management": 27,
-    "Climate & heat": 19,
-    "Fisheries & fauna": 19,
-    "Blue carbon": 17,
-    "Physiology & productivity": 17,
-    "Water quality & nutrients": 16,
-    "Restoration": 15,
-    "Mapping & remote sensing": 14,
-    "Social & economic": 13,
-    "General seagrass science": 9,
-    "Microbiome & disease": 7,
-    "Biogeochemistry": 4,
-    "Genetics & genomics": 4,
-    "Pollution & contaminants": 2
+    "Physiology & productivity": 16,
+    "Biodiversity & ecology": 14,
+    "Conservation & management": 12,
+    "Climate & heat": 11,
+    "Mapping & remote sensing": 9,
+    "Fisheries & fauna": 8,
+    "Water quality & nutrients": 8,
+    "Blue carbon": 6,
+    "Restoration": 5,
+    "General seagrass science": 4,
+    "Social & economic": 3,
+    "Microbiome & disease": 3,
+    "Biogeochemistry": 2
   },
   "publisher_counts": {
-    "Elsevier": 14,
+    "European Organization for Nuclear Research": 11,
     "Other / independent": 10,
-    "European Organization for Nuclear Research": 7,
-    "Taylor & Francis": 4,
-    "Frontiers": 4,
-    "Springer Nature": 3,
-    "Wiley": 3,
-    "Multidisciplinary Digital Publishing Institute": 2,
-    "IOP Publishing": 2,
-    "Science, Technology, and Education Care": 2,
     "Figshare (United Kingdom)": 2,
-    "Copernicus": 2
+    "Springer Nature": 2,
+    "Multidisciplinary Digital Publishing Institute": 2,
+    "Science, Technology, and Education Care": 2,
+    "Copernicus": 2,
+    "Taylor & Francis": 1,
+    "Center for Open Science": 1,
+    "Edith Cowan University": 1,
+    "Elsevier": 1,
+    "University of California San Diego": 1
   },
   "top_papers": [
     {
@@ -85,81 +83,6 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.13025/30683",
-      "title": "Optimising seagrass restoration in Ireland: integrating cultivation, transplantation, ecological monitoring and seed-based approaches",
-      "authors": [
-        "Olivia Philo"
-      ],
-      "journal": "Research Repository UCD (University College Dublin)",
-      "publisher_group": "University College Dublin",
-      "published_date": "2026-12-01",
-      "first_seen": "2026-12-08",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.13025/30683",
-      "themes": [
-        "Restoration",
-        "Climate & heat",
-        "Blue carbon",
-        "Biodiversity & ecology",
-        "Water quality & nutrients",
-        "Physiology & productivity"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.3389/fmars.2026.2020553",
-      "title": "Heat stress and hydrodynamic exchange shape wasting disease severity in seagrass meadows",
-      "authors": [
-        "Kylor Kerns",
-        "Karen J. McGlathery",
-        "Lillian R. Aoki",
-        "Peter Garneau",
-        "A. Randall Hughes",
-        "Anne Randall Hughes",
-        "K. Kerns",
-        "K. McGlathery",
-        "A. R. Hughes"
-      ],
-      "journal": "Frontiers in Marine Science",
-      "publisher_group": "Frontiers",
-      "published_date": "2026-12-01",
-      "first_seen": "2026-12-03",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.3389/fmars.2026.2020553",
-      "themes": [
-        "Biodiversity & ecology",
-        "Climate & heat",
-        "Microbiome & disease"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.18130/5kbh-mw84",
-      "title": "Sediment community contributions to a temperate eelgrass meadow",
-      "authors": [
-        "Luke D. Groff"
-      ],
-      "journal": "Libra",
-      "publisher_group": "Other / independent",
-      "published_date": "2026-12-01",
-      "first_seen": "2026-12-01",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.18130/5kbh-mw84",
-      "themes": [
-        "Biodiversity & ecology",
-        "Biogeochemistry",
-        "Blue carbon",
-        "Fisheries & fauna",
-        "Microbiome & disease",
-        "Physiology & productivity",
-        "Social & economic"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
       "uid": "10.61761/seamas.4.1.76-84",
       "title": "Analysis of Periphyton Abundance in Seagrass Leaves of Thalassia hemprichii on Nirwana Beach, Padang City, West Sumatra",
       "authors": [
@@ -206,98 +129,6 @@
       "why_it_matters": ""
     },
     {
-      "uid": "13d83b41bf327d23805b",
-      "title": "Seagrasses (Zosteraceae And Ruppiaceae) In Russia: Distribution, Diversity, Prospects For Further Research",
-      "authors": [
-        "A. Iurmanov",
-        "I. Popov",
-        "A. Gnedenko",
-        "Y. Lebedev",
-        "M. Kulikovskiy"
-      ],
-      "journal": "Geography, Environment, Sustainability",
-      "publisher_group": "Lomonosov Moscow State University",
-      "published_date": "2026-12-01",
-      "first_seen": "2026-08-22",
-      "discovery_type": "baseline",
-      "url": "https://ges.rgo.ru/jour/article/view/4463",
-      "themes": [
-        "Mapping & remote sensing"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.1016/j.indic.2026.101538",
-      "title": "Unlocking spatial ecological assessment for tropical seagrass habitats using a new rapid assessment method (SEARAM)",
-      "authors": [
-        "Mathieu Pinault",
-        "Léo Broudic",
-        "Julien Wickel",
-        "Jean-Benoit Nicet",
-        "Fanny Kerninon",
-        "Katia Ballorain",
-        "Touria Bajjouk",
-        "Oriane Lepeigneul",
-        "Benjamin Bergerot",
-        "Jean-Benoît Nicet",
-        "M. Pinault",
-        "L. Broudic",
-        "J. Wickel",
-        "J. Nicet",
-        "F. Kerninon",
-        "K. Ballorain",
-        "T. Bajjouk",
-        "B. Bergerot"
-      ],
-      "journal": "Environmental and Sustainability Indicators",
-      "publisher_group": "Elsevier",
-      "published_date": "2026-12-01",
-      "first_seen": "2026-09-20",
-      "discovery_type": "recently_indexed",
-      "url": "https://doi.org/10.1016/j.indic.2026.101538",
-      "themes": [
-        "Biodiversity & ecology",
-        "Blue carbon",
-        "Conservation & management",
-        "Fisheries & fauna",
-        "General seagrass science",
-        "Water quality & nutrients"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.1016/j.rsma.2026.105756",
-      "title": "Distance to the coast explains inorganic, but not organic, carbon stocks of a tropical seagrass meadow in the southern Gulf of Mexico",
-      "authors": [
-        "Pauline Santana-Pérez",
-        "Bruno Manuel Chávez-Vergara",
-        "Daniel Pech",
-        "Ángel Eliezer Bravo-Monzón",
-        "Virginia Santana-Pérez",
-        "María José Chan-Sólis",
-        "Cristina Montiel-González",
-        "Bruno Chávez-Vergara",
-        "Angel E. Bravo-Monzón",
-        "B. Chávez-Vergara",
-        "D. Pech",
-        "Á. E. Bravo-Monzón",
-        "María José Chan-Solís"
-      ],
-      "journal": "Regional Studies in Marine Science",
-      "publisher_group": "Elsevier",
-      "published_date": "2026-12-01",
-      "first_seen": "2026-12-04",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1016/j.rsma.2026.105756",
-      "themes": [
-        "Blue carbon"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
       "uid": "10.70102/aeef/v4i4/af260414",
       "title": "Seasonal Variation in Seagrass Epiphyte Communities and their Contribution to Coastal Primary Productivity",
       "authors": [
@@ -315,6 +146,166 @@
         "Blue carbon",
         "Climate & heat",
         "Physiology & productivity",
+        "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.1007/s13280-026-02523-7",
+      "title": "Governance of blue carbon credits in seagrass conservation and restoration: Bottlenecks and requirements.",
+      "authors": [
+        "Hanssen L",
+        "Hanssen SV",
+        "van Katwijk MM",
+        "Lucien Hanssen",
+        "Steef V. Hanssen",
+        "Marieke M. van Katwijk",
+        "L. Hanssen",
+        "S. Hanssen",
+        "M. V. van Katwijk"
+      ],
+      "journal": "Ambio",
+      "publisher_group": "Springer Nature",
+      "published_date": "2026-12-06",
+      "first_seen": "2026-12-07",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.1007/s13280-026-02523-7",
+      "themes": [
+        "Blue carbon",
+        "Conservation & management",
+        "Restoration",
+        "Social & economic"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.25958/e1j3-h085",
+      "title": "Seagrass thermal tolerance and implications for resilience under ocean warming and marine heatwaves",
+      "authors": [
+        "Nicole E. Said"
+      ],
+      "journal": "Edith Cowan University Research Online (Edith Cowan University)",
+      "publisher_group": "Edith Cowan University",
+      "published_date": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.25958/e1j3-h085",
+      "themes": [
+        "Climate & heat",
+        "Conservation & management",
+        "Physiology & productivity",
+        "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.6084/m9.figshare.35249773.v1",
+      "title": "Data_Tight coupling of photosynthetic impairment and membrane failure defines acute heat tolerance in the intertidal seagrass Halophila ovalis",
+      "authors": [
+        "Chanaka Premarathne"
+      ],
+      "journal": "Figshare",
+      "publisher_group": "Figshare (United Kingdom)",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.6084/m9.figshare.35249773.v1",
+      "themes": [
+        "Physiology & productivity"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.3390/jmse14232320",
+      "title": "Sulfidic Patch Formation by Macroalgal Blooms Impairs Seagrass Photosynthesis in the Gulf of Aqaba, Red Sea",
+      "authors": [
+        "Neta Soto",
+        "Irina Zweig",
+        "Maayan Mazal Malul",
+        "Gilad Antler",
+        "Soto N",
+        "Malul MM",
+        "Antler G",
+        "I. Zweig",
+        "G. Antler"
+      ],
+      "journal": "Journal of Marine Science and Engineering",
+      "publisher_group": "MDPI",
+      "published_date": "2026-12-03",
+      "first_seen": "2026-08-22",
+      "discovery_type": "baseline",
+      "url": "https://doi.org/10.3390/jmse14232320",
+      "themes": [
+        "Biodiversity & ecology",
+        "Biogeochemistry",
+        "Conservation & management",
+        "Microbiome & disease",
+        "Physiology & productivity",
+        "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.5194/isprs-archives-l-m-1-2026-409-2026",
+      "title": "Multi-Resolution Satellite Monitoring of Seagrass Dynamics in Cyprus under Climate Change Using Sentinel-2 and PlanetScope",
+      "authors": [
+        "Despoina Makri",
+        "Christodoulos Mettas",
+        "Athos Agapiou",
+        "Diofantos Hadjimitsis",
+        "D. Makri",
+        "C. Mettas",
+        "A. Agapiou",
+        "D. Hadjimitsis",
+        "Άθως Αγαπίου",
+        "Diofantos G. Hadjimitsis",
+        "Despina Makri"
+      ],
+      "journal": "The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences",
+      "publisher_group": "Copernicus",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-04",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.5194/isprs-archives-l-m-1-2026-409-2026",
+      "themes": [
+        "Climate & heat",
+        "Mapping & remote sensing",
+        "Restoration",
+        "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.5194/isprs-archives-l-m-1-2026-29-2026",
+      "title": "A Machine Learning Approach for Seagrass Classification Using Combined Multispectral and Thermal UAV Features",
+      "authors": [
+        "Ilyas Aydin",
+        "Umut Gunes Sefercik",
+        "Gurcan Buyuksalih",
+        "I. Aydin",
+        "U. G. Sefercik",
+        "G. Buyuksalih",
+        "Gürcan Büyüksalih",
+        "U. Sefercik"
+      ],
+      "journal": "The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences",
+      "publisher_group": "Copernicus",
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.5194/isprs-archives-l-m-1-2026-29-2026",
+      "themes": [
+        "Biodiversity & ecology",
+        "Climate & heat",
+        "Conservation & management",
+        "Mapping & remote sensing",
+        "Social & economic",
         "Water quality & nutrients"
       ],
       "ai_summary": "",
