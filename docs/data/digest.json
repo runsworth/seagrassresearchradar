@@ -1,36 +1,37 @@
 {
-  "generated_at": "2026-12-09T18:58:40+00:00",
+  "generated_at": "2026-12-10T20:53:54+00:00",
   "window_days": 7,
-  "new_papers": 38,
-  "newly_discovered": 190,
+  "new_papers": 37,
+  "newly_discovered": 226,
   "theme_counts": {
-    "Physiology & productivity": 16,
-    "Biodiversity & ecology": 14,
+    "Biodiversity & ecology": 13,
+    "Physiology & productivity": 13,
     "Conservation & management": 12,
-    "Climate & heat": 11,
-    "Mapping & remote sensing": 9,
-    "Fisheries & fauna": 8,
+    "Climate & heat": 9,
     "Water quality & nutrients": 8,
-    "Blue carbon": 6,
-    "Restoration": 5,
+    "Fisheries & fauna": 7,
+    "Blue carbon": 7,
+    "Mapping & remote sensing": 5,
+    "Microbiome & disease": 4,
     "General seagrass science": 4,
-    "Social & economic": 3,
-    "Microbiome & disease": 3,
-    "Biogeochemistry": 2
+    "Restoration": 4,
+    "Biogeochemistry": 3,
+    "Social & economic": 2,
+    "Genetics & genomics": 1
   },
   "publisher_counts": {
-    "European Organization for Nuclear Research": 11,
-    "Other / independent": 10,
+    "European Organization for Nuclear Research": 10,
+    "Other / independent": 8,
+    "MDPI": 2,
+    "Elsevier": 2,
     "Figshare (United Kingdom)": 2,
     "Springer Nature": 2,
     "Multidisciplinary Digital Publishing Institute": 2,
     "Science, Technology, and Education Care": 2,
-    "Copernicus": 2,
+    "Oxford University Press": 1,
+    "Inter-Research": 1,
     "Taylor & Francis": 1,
-    "Center for Open Science": 1,
-    "Edith Cowan University": 1,
-    "Elsevier": 1,
-    "University of California San Diego": 1
+    "Center for Open Science": 1
   },
   "top_papers": [
     {
@@ -78,6 +79,33 @@
         "Blue carbon",
         "Climate & heat",
         "Physiology & productivity"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.1016/j.marpolbul.2026.120706",
+      "title": "Intertidal-subtidal sediment contrasts reveal divergent carbon-stock patterns and organic-matter properties in temperate eelgrass (Zostera marina) meadows.",
+      "authors": [
+        "Li Y",
+        "Wang L",
+        "Xu S",
+        "Jing X",
+        "Yuhuan Li",
+        "Lan Wang",
+        "Shuai Xu",
+        "Xiaoyan Jing",
+        "Shaochun Xu"
+      ],
+      "journal": "Marine pollution bulletin",
+      "publisher_group": "Elsevier",
+      "published_date": "2026-12-09",
+      "first_seen": "2026-12-10",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120706",
+      "themes": [
+        "Blue carbon",
+        "General seagrass science"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -220,92 +248,41 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.3390/jmse14232320",
-      "title": "Sulfidic Patch Formation by Macroalgal Blooms Impairs Seagrass Photosynthesis in the Gulf of Aqaba, Red Sea",
+      "uid": "10.57760/sciencedb.cjae.000gh",
+      "title": "Sedimentary organic carbon data from the Halophila beccarii seagrass bed in Maowei Sea",
       "authors": [
-        "Neta Soto",
-        "Irina Zweig",
-        "Maayan Mazal Malul",
-        "Gilad Antler",
-        "Soto N",
-        "Malul MM",
-        "Antler G",
-        "I. Zweig",
-        "G. Antler"
+        "Qiu Siting",
+        "邱广龙"
       ],
-      "journal": "Journal of Marine Science and Engineering",
-      "publisher_group": "MDPI",
-      "published_date": "2026-12-03",
-      "first_seen": "2026-08-22",
-      "discovery_type": "baseline",
-      "url": "https://doi.org/10.3390/jmse14232320",
+      "journal": "ScienceDB",
+      "publisher_group": "Other / independent",
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-10",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.57760/sciencedb.cjae.000gh",
+      "themes": [
+        "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.1093/ismehm/aazag031",
+      "title": "Selection strategies for nutrient cycling in seagrass microbiome",
+      "authors": [
+        "Clarence Wei Hung Sim",
+        "Rebecca Josephine Case"
+      ],
+      "journal": "ISME Host Microbe",
+      "publisher_group": "Oxford University Press",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.1093/ismehm/aazag031",
       "themes": [
         "Biodiversity & ecology",
-        "Biogeochemistry",
-        "Conservation & management",
+        "Genetics & genomics",
         "Microbiome & disease",
-        "Physiology & productivity",
-        "Water quality & nutrients"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.5194/isprs-archives-l-m-1-2026-409-2026",
-      "title": "Multi-Resolution Satellite Monitoring of Seagrass Dynamics in Cyprus under Climate Change Using Sentinel-2 and PlanetScope",
-      "authors": [
-        "Despoina Makri",
-        "Christodoulos Mettas",
-        "Athos Agapiou",
-        "Diofantos Hadjimitsis",
-        "D. Makri",
-        "C. Mettas",
-        "A. Agapiou",
-        "D. Hadjimitsis",
-        "Άθως Αγαπίου",
-        "Diofantos G. Hadjimitsis",
-        "Despina Makri"
-      ],
-      "journal": "The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences",
-      "publisher_group": "Copernicus",
-      "published_date": "2026-12-02",
-      "first_seen": "2026-12-04",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.5194/isprs-archives-l-m-1-2026-409-2026",
-      "themes": [
-        "Climate & heat",
-        "Mapping & remote sensing",
-        "Restoration",
-        "Water quality & nutrients"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.5194/isprs-archives-l-m-1-2026-29-2026",
-      "title": "A Machine Learning Approach for Seagrass Classification Using Combined Multispectral and Thermal UAV Features",
-      "authors": [
-        "Ilyas Aydin",
-        "Umut Gunes Sefercik",
-        "Gurcan Buyuksalih",
-        "I. Aydin",
-        "U. G. Sefercik",
-        "G. Buyuksalih",
-        "Gürcan Büyüksalih",
-        "U. Sefercik"
-      ],
-      "journal": "The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences",
-      "publisher_group": "Copernicus",
-      "published_date": "2026-12-02",
-      "first_seen": "2026-12-03",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.5194/isprs-archives-l-m-1-2026-29-2026",
-      "themes": [
-        "Biodiversity & ecology",
-        "Climate & heat",
-        "Conservation & management",
-        "Mapping & remote sensing",
-        "Social & economic",
         "Water quality & nutrients"
       ],
       "ai_summary": "",
