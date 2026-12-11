@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-10T20:53:54+00:00",
+  "generated_at": "2026-12-11T21:58:27+00:00",
   "window_days": 7,
-  "new_papers": 37,
-  "newly_discovered": 226,
+  "new_papers": 33,
+  "newly_discovered": 218,
   "theme_counts": {
-    "Biodiversity & ecology": 13,
-    "Physiology & productivity": 13,
-    "Conservation & management": 12,
-    "Climate & heat": 9,
-    "Water quality & nutrients": 8,
-    "Fisheries & fauna": 7,
-    "Blue carbon": 7,
-    "Mapping & remote sensing": 5,
-    "Microbiome & disease": 4,
-    "General seagrass science": 4,
+    "Fisheries & fauna": 10,
+    "Biodiversity & ecology": 10,
+    "Physiology & productivity": 9,
+    "Conservation & management": 8,
+    "Water quality & nutrients": 6,
+    "Mapping & remote sensing": 6,
+    "Climate & heat": 6,
+    "Blue carbon": 5,
     "Restoration": 4,
-    "Biogeochemistry": 3,
+    "General seagrass science": 3,
+    "Microbiome & disease": 3,
+    "Biogeochemistry": 2,
     "Social & economic": 2,
     "Genetics & genomics": 1
   },
   "publisher_counts": {
-    "European Organization for Nuclear Research": 10,
-    "Other / independent": 8,
-    "MDPI": 2,
-    "Elsevier": 2,
+    "European Organization for Nuclear Research": 8,
+    "Other / independent": 5,
+    "Springer Nature": 3,
+    "Multidisciplinary Digital Publishing Institute": 3,
     "Figshare (United Kingdom)": 2,
-    "Springer Nature": 2,
-    "Multidisciplinary Digital Publishing Institute": 2,
-    "Science, Technology, and Education Care": 2,
+    "Elsevier": 2,
+    "UNESCO": 1,
+    "PNAS / NAS": 1,
     "Oxford University Press": 1,
     "Inter-Research": 1,
     "Taylor & Francis": 1,
@@ -35,50 +35,37 @@
   },
   "top_papers": [
     {
-      "uid": "10.1016/j.envres.2026.126348",
-      "title": "Anthropogenic pressure and depositional context shape sediment organic carbon storage and potential stability in intertidal seagrass meadows.",
+      "uid": "10.1016/j.marenvres.2026.108605",
+      "title": "Habitat modification by the invasive seagrass Halophila stipulacea: effect on macrozoobenthic assemblages in the Ionian Sea.",
       "authors": [
-        "Yue S",
-        "Suonan Z",
-        "Zhang Y",
-        "Zhang F",
-        "Wang X",
-        "Kim SH",
-        "Liu M",
-        "Yuan Y",
-        "Xu S",
-        "Zhang X",
-        "Zhou Y",
-        "Lee KS",
-        "Shidong Yue",
-        "Zhaxi Suonan",
-        "Yu Zhang",
-        "Fei Zhang",
-        "Xinhua Wang",
-        "Seung Hyeon Kim",
-        "Mingjie Liu",
-        "Yuan Yuan",
-        "Shaochun Xu",
-        "Xiaomei Zhang",
-        "Zhou Yi",
-        "Kun‐Seop Lee",
-        "Yi Zhou",
-        "Kun-Seop Lee",
-        "S. Yue",
-        "Z. Suonan",
-        "Xin-Hua Wang",
-        "S. Kim"
+        "Langeneck J",
+        "Necci F",
+        "Rainò M",
+        "Putignano M",
+        "Mancini E",
+        "Toso A",
+        "Musco L",
+        "Joachim Langeneck",
+        "Francesca Necci",
+        "Marco Rainò",
+        "Matteo Putignano",
+        "Emanuele Mancini",
+        "Andrea Toso",
+        "Luigi Musco",
+        "J. Langeneck",
+        "M. Rainó",
+        "M. Putignano",
+        "L. Musco"
       ],
-      "journal": "Environmental research",
+      "journal": "Marine environmental research",
       "publisher_group": "Elsevier",
-      "published_date": "2026-12-03",
-      "first_seen": "2026-12-04",
+      "published_date": "2026-12-05",
+      "first_seen": "2026-12-06",
       "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1016/j.envres.2026.126348",
+      "url": "https://doi.org/10.1016/j.marenvres.2026.108605",
       "themes": [
-        "Blue carbon",
-        "Climate & heat",
-        "Physiology & productivity"
+        "Biodiversity & ecology",
+        "Fisheries & fauna"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -95,7 +82,10 @@
         "Lan Wang",
         "Shuai Xu",
         "Xiaoyan Jing",
-        "Shaochun Xu"
+        "Shaochun Xu",
+        "Yu-Huan Li",
+        "Shao-Chun Xu",
+        "Xiao-Yan Jing"
       ],
       "journal": "Marine pollution bulletin",
       "publisher_group": "Elsevier",
@@ -134,29 +124,6 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.61761/seamas.4.1.43-50",
-      "title": "Biomass and Carbon Storage in Thalassia hemprichii Seagrass on Nirwana Beach, West Sumatra Province",
-      "authors": [
-        "Fahza Khinayah Afifah",
-        "Zulkifli Zulkifli",
-        "Bintal Amin",
-        "Z. Zulkifli"
-      ],
-      "journal": "South East Asian Marine Sciences Journal",
-      "publisher_group": "Science, Technology, and Education Care",
-      "published_date": "2026-12-03",
-      "first_seen": "2026-12-05",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.61761/seamas.4.1.43-50",
-      "themes": [
-        "Blue carbon",
-        "Physiology & productivity",
-        "Water quality & nutrients"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
       "uid": "10.70102/aeef/v4i4/af260414",
       "title": "Seasonal Variation in Seagrass Epiphyte Communities and their Contribution to Coastal Primary Productivity",
       "authors": [
@@ -175,6 +142,26 @@
         "Climate & heat",
         "Physiology & productivity",
         "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.15407/ukrbotj83.06.467",
+      "title": "Indirect evidence of the presence of seagrass meadows in the Priabonian (Eocene, Palaeogene) palaeobasin of central Ukraine",
+      "authors": [
+        "Vitaly S. Dernov",
+        "G.G. Kovalenko",
+        "V.S. Dernov"
+      ],
+      "journal": "Ukrainian Botanical Journal",
+      "publisher_group": "PNAS / NAS",
+      "published_date": "2026-12-09",
+      "first_seen": "2026-12-11",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.15407/ukrbotj83.06.467",
+      "themes": [
+        "Fisheries & fauna"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -230,6 +217,25 @@
       "why_it_matters": ""
     },
     {
+      "uid": "10.6084/m9.figshare.35271868",
+      "title": "Tight coupling of photosynthetic impairment and membrane failure defines acute heat tolerance in the intertidal seagrass Halophila ovalis",
+      "authors": [
+        "Chanaka Premarathne",
+        "University of Hong Kong"
+      ],
+      "journal": "Figshare",
+      "publisher_group": "Figshare (United Kingdom)",
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.6084/m9.figshare.35271868",
+      "themes": [
+        "Physiology & productivity"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
       "uid": "10.6084/m9.figshare.35249773.v1",
       "title": "Data_Tight coupling of photosynthetic impairment and membrane failure defines acute heat tolerance in the intertidal seagrass Halophila ovalis",
       "authors": [
@@ -261,28 +267,6 @@
       "discovery_type": "new_publication",
       "url": "https://doi.org/10.57760/sciencedb.cjae.000gh",
       "themes": [
-        "Water quality & nutrients"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.1093/ismehm/aazag031",
-      "title": "Selection strategies for nutrient cycling in seagrass microbiome",
-      "authors": [
-        "Clarence Wei Hung Sim",
-        "Rebecca Josephine Case"
-      ],
-      "journal": "ISME Host Microbe",
-      "publisher_group": "Oxford University Press",
-      "published_date": "2026-12-10",
-      "first_seen": "2026-12-10",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1093/ismehm/aazag031",
-      "themes": [
-        "Biodiversity & ecology",
-        "Genetics & genomics",
-        "Microbiome & disease",
         "Water quality & nutrients"
       ],
       "ai_summary": "",
