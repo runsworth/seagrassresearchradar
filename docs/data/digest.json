@@ -1,39 +1,63 @@
 {
-  "generated_at": "2026-12-11T21:58:27+00:00",
+  "generated_at": "2026-12-12T20:44:58+00:00",
   "window_days": 7,
-  "new_papers": 33,
-  "newly_discovered": 218,
+  "new_papers": 38,
+  "newly_discovered": 210,
   "theme_counts": {
+    "Biodiversity & ecology": 11,
+    "Climate & heat": 10,
     "Fisheries & fauna": 10,
-    "Biodiversity & ecology": 10,
     "Physiology & productivity": 9,
     "Conservation & management": 8,
+    "Mapping & remote sensing": 7,
+    "Blue carbon": 6,
     "Water quality & nutrients": 6,
-    "Mapping & remote sensing": 6,
-    "Climate & heat": 6,
-    "Blue carbon": 5,
+    "Microbiome & disease": 5,
     "Restoration": 4,
     "General seagrass science": 3,
-    "Microbiome & disease": 3,
+    "Genetics & genomics": 2,
     "Biogeochemistry": 2,
-    "Social & economic": 2,
-    "Genetics & genomics": 1
+    "Social & economic": 2
   },
   "publisher_counts": {
-    "European Organization for Nuclear Research": 8,
-    "Other / independent": 5,
+    "European Organization for Nuclear Research": 10,
+    "Other / independent": 7,
+    "Elsevier": 4,
     "Springer Nature": 3,
     "Multidisciplinary Digital Publishing Institute": 3,
     "Figshare (United Kingdom)": 2,
-    "Elsevier": 2,
+    "Edith Cowan University": 1,
     "UNESCO": 1,
     "PNAS / NAS": 1,
     "Oxford University Press": 1,
     "Inter-Research": 1,
-    "Taylor & Francis": 1,
-    "Center for Open Science": 1
+    "Taylor & Francis": 1
   },
   "top_papers": [
+    {
+      "uid": "10.1016/j.ecss.2026.110456",
+      "title": "Isotopic niches of herbivorous fishes and juvenile green turtles off Cyprus, Eastern Mediterranean",
+      "authors": [
+        "Luís Cardona",
+        "Alessandra Cani",
+        "Emily Nikolaidi",
+        "Angela Mastrogiacomo",
+        "Simon Demetropoulos"
+      ],
+      "journal": "Estuarine Coastal and Shelf Science",
+      "publisher_group": "Elsevier",
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-12",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.1016/j.ecss.2026.110456",
+      "themes": [
+        "Climate & heat",
+        "Fisheries & fauna",
+        "Biodiversity & ecology"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
     {
       "uid": "10.1016/j.marenvres.2026.108605",
       "title": "Habitat modification by the invasive seagrass Halophila stipulacea: effect on macrozoobenthic assemblages in the Ionian Sea.",
@@ -96,29 +120,6 @@
       "themes": [
         "Blue carbon",
         "General seagrass science"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.61761/seamas.4.1.76-84",
-      "title": "Analysis of Periphyton Abundance in Seagrass Leaves of Thalassia hemprichii on Nirwana Beach, Padang City, West Sumatra",
-      "authors": [
-        "Zulkifli Zulkifli",
-        "Sofyan Husein Siregar",
-        "Aldo Fernando",
-        "Z. Zulkifli",
-        "S. H. Siregar"
-      ],
-      "journal": "South East Asian Marine Sciences Journal",
-      "publisher_group": "Science, Technology, and Education Care",
-      "published_date": "2026-12-04",
-      "first_seen": "2026-12-05",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.61761/seamas.4.1.76-84",
-      "themes": [
-        "Fisheries & fauna",
-        "Physiology & productivity"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -196,22 +197,19 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.25958/e1j3-h085",
-      "title": "Seagrass thermal tolerance and implications for resilience under ocean warming and marine heatwaves",
+      "uid": "10.17632/g37wdzrctt",
+      "title": "Photophysiological responses of the seagrass Ruppia maritima to crude oil water accommodated fraction exposure: A comparison between naïve and chronically exposed populations",
       "authors": [
-        "Nicole E. Said"
+        "Nicholas Culligan"
       ],
-      "journal": "Edith Cowan University Research Online (Edith Cowan University)",
-      "publisher_group": "Edith Cowan University",
-      "published_date": "2026-12-04",
-      "first_seen": "2026-12-05",
+      "journal": "Mendeley Data",
+      "publisher_group": "Other / independent",
+      "published_date": "2026-12-11",
+      "first_seen": "2026-12-12",
       "discovery_type": "new_publication",
-      "url": "https://doi.org/10.25958/e1j3-h085",
+      "url": "https://doi.org/10.17632/g37wdzrctt",
       "themes": [
-        "Climate & heat",
-        "Conservation & management",
-        "Physiology & productivity",
-        "Water quality & nutrients"
+        "Physiology & productivity"
       ],
       "ai_summary": "",
       "why_it_matters": ""
