@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-12T20:44:58+00:00",
+  "generated_at": "2026-12-13T19:56:32+00:00",
   "window_days": 7,
-  "new_papers": 38,
-  "newly_discovered": 210,
+  "new_papers": 39,
+  "newly_discovered": 172,
   "theme_counts": {
-    "Biodiversity & ecology": 11,
-    "Climate & heat": 10,
+    "Biodiversity & ecology": 12,
     "Fisheries & fauna": 10,
+    "Climate & heat": 10,
+    "Conservation & management": 9,
     "Physiology & productivity": 9,
-    "Conservation & management": 8,
     "Mapping & remote sensing": 7,
+    "Water quality & nutrients": 7,
     "Blue carbon": 6,
-    "Water quality & nutrients": 6,
-    "Microbiome & disease": 5,
+    "Microbiome & disease": 6,
     "Restoration": 4,
+    "Social & economic": 3,
+    "Genetics & genomics": 3,
     "General seagrass science": 3,
-    "Genetics & genomics": 2,
-    "Biogeochemistry": 2,
-    "Social & economic": 2
+    "Biogeochemistry": 2
   },
   "publisher_counts": {
     "European Organization for Nuclear Research": 10,
@@ -26,12 +26,12 @@
     "Springer Nature": 3,
     "Multidisciplinary Digital Publishing Institute": 3,
     "Figshare (United Kingdom)": 2,
+    "Wiley": 1,
     "Edith Cowan University": 1,
     "UNESCO": 1,
     "PNAS / NAS": 1,
     "Oxford University Press": 1,
-    "Inter-Research": 1,
-    "Taylor & Francis": 1
+    "Inter-Research": 1
   },
   "top_papers": [
     {
@@ -51,44 +51,8 @@
       "discovery_type": "new_publication",
       "url": "https://doi.org/10.1016/j.ecss.2026.110456",
       "themes": [
-        "Climate & heat",
-        "Fisheries & fauna",
-        "Biodiversity & ecology"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.1016/j.marenvres.2026.108605",
-      "title": "Habitat modification by the invasive seagrass Halophila stipulacea: effect on macrozoobenthic assemblages in the Ionian Sea.",
-      "authors": [
-        "Langeneck J",
-        "Necci F",
-        "Rainò M",
-        "Putignano M",
-        "Mancini E",
-        "Toso A",
-        "Musco L",
-        "Joachim Langeneck",
-        "Francesca Necci",
-        "Marco Rainò",
-        "Matteo Putignano",
-        "Emanuele Mancini",
-        "Andrea Toso",
-        "Luigi Musco",
-        "J. Langeneck",
-        "M. Rainó",
-        "M. Putignano",
-        "L. Musco"
-      ],
-      "journal": "Marine environmental research",
-      "publisher_group": "Elsevier",
-      "published_date": "2026-12-05",
-      "first_seen": "2026-12-06",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1016/j.marenvres.2026.108605",
-      "themes": [
         "Biodiversity & ecology",
+        "Climate & heat",
         "Fisheries & fauna"
       ],
       "ai_summary": "",
@@ -266,6 +230,34 @@
       "url": "https://doi.org/10.57760/sciencedb.cjae.000gh",
       "themes": [
         "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.1016/j.geoderma.2026.118168",
+      "title": "Marine thermal stress alters detrital and microbial processes supporting seagrass blue carbon storage",
+      "authors": [
+        "Zhaxi Suonan",
+        "Hae-Sik Jeong",
+        "Eunhye Jo",
+        "Seung Hyeon Kim",
+        "Ki Young Kim",
+        "Fei Zhang",
+        "Kun-Seop Lee",
+        "Kun‐Seop Lee"
+      ],
+      "journal": "Geoderma",
+      "publisher_group": "Elsevier",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-12",
+      "discovery_type": "recently_indexed",
+      "url": "https://doi.org/10.1016/j.geoderma.2026.118168",
+      "themes": [
+        "Biodiversity & ecology",
+        "Blue carbon",
+        "Climate & heat",
+        "Microbiome & disease"
       ],
       "ai_summary": "",
       "why_it_matters": ""
