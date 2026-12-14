@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-13T19:56:32+00:00",
+  "generated_at": "2026-12-14T22:40:43+00:00",
   "window_days": 7,
   "new_papers": 39,
   "newly_discovered": 172,
   "theme_counts": {
-    "Biodiversity & ecology": 12,
-    "Fisheries & fauna": 10,
+    "Physiology & productivity": 11,
+    "Fisheries & fauna": 11,
+    "Biodiversity & ecology": 11,
     "Climate & heat": 10,
     "Conservation & management": 9,
-    "Physiology & productivity": 9,
     "Mapping & remote sensing": 7,
     "Water quality & nutrients": 7,
-    "Blue carbon": 6,
-    "Microbiome & disease": 6,
+    "Blue carbon": 5,
+    "General seagrass science": 4,
     "Restoration": 4,
+    "Microbiome & disease": 4,
     "Social & economic": 3,
     "Genetics & genomics": 3,
-    "General seagrass science": 3,
     "Biogeochemistry": 2
   },
   "publisher_counts": {
     "European Organization for Nuclear Research": 10,
-    "Other / independent": 7,
+    "Other / independent": 8,
     "Elsevier": 4,
-    "Springer Nature": 3,
-    "Multidisciplinary Digital Publishing Institute": 3,
+    "Springer Nature": 2,
     "Figshare (United Kingdom)": 2,
+    "Multidisciplinary Digital Publishing Institute": 2,
+    "MDPI": 1,
+    "Civiliza Publishing": 1,
     "Wiley": 1,
     "Edith Cowan University": 1,
     "UNESCO": 1,
-    "PNAS / NAS": 1,
-    "Oxford University Press": 1,
-    "Inter-Research": 1
+    "PNAS / NAS": 1
   },
   "top_papers": [
     {
@@ -127,35 +127,6 @@
       "url": "https://doi.org/10.15407/ukrbotj83.06.467",
       "themes": [
         "Fisheries & fauna"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.1007/s13280-026-02523-7",
-      "title": "Governance of blue carbon credits in seagrass conservation and restoration: Bottlenecks and requirements.",
-      "authors": [
-        "Hanssen L",
-        "Hanssen SV",
-        "van Katwijk MM",
-        "Lucien Hanssen",
-        "Steef V. Hanssen",
-        "Marieke M. van Katwijk",
-        "L. Hanssen",
-        "S. Hanssen",
-        "M. V. van Katwijk"
-      ],
-      "journal": "Ambio",
-      "publisher_group": "Springer Nature",
-      "published_date": "2026-12-06",
-      "first_seen": "2026-12-07",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1007/s13280-026-02523-7",
-      "themes": [
-        "Blue carbon",
-        "Conservation & management",
-        "Restoration",
-        "Social & economic"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -258,6 +229,32 @@
         "Blue carbon",
         "Climate & heat",
         "Microbiome & disease"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.25958/btvw-2k55",
+      "title": "Local context and thermal extremes shape long-term seagrass trajectories",
+      "authors": [
+        "Chanelle L. Webster",
+        "Kathryn McMahon",
+        "Ebenezer Afrifa‐Yamoah",
+        "Nicole E. Said",
+        "Belinda C. Martin",
+        "Claire L. Ross",
+        "Renae K. Hovey",
+        "Simone Strydom"
+      ],
+      "journal": "Research Online (Edith Cowan University)",
+      "publisher_group": "Edith Cowan University",
+      "published_date": "2026-12-11",
+      "first_seen": "2026-12-12",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.25958/btvw-2k55",
+      "themes": [
+        "Climate & heat",
+        "Conservation & management"
       ],
       "ai_summary": "",
       "why_it_matters": ""
