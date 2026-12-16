@@ -1,59 +1,82 @@
 {
-  "generated_at": "2026-12-14T22:40:43+00:00",
+  "generated_at": "2026-12-16T01:12:43+00:00",
   "window_days": 7,
-  "new_papers": 39,
-  "newly_discovered": 172,
+  "new_papers": 35,
+  "newly_discovered": 166,
   "theme_counts": {
-    "Physiology & productivity": 11,
-    "Fisheries & fauna": 11,
+    "Conservation & management": 13,
     "Biodiversity & ecology": 11,
-    "Climate & heat": 10,
-    "Conservation & management": 9,
-    "Mapping & remote sensing": 7,
-    "Water quality & nutrients": 7,
-    "Blue carbon": 5,
+    "Water quality & nutrients": 10,
+    "Climate & heat": 9,
+    "Fisheries & fauna": 9,
+    "Physiology & productivity": 8,
+    "Microbiome & disease": 5,
+    "Mapping & remote sensing": 5,
+    "Blue carbon": 4,
     "General seagrass science": 4,
-    "Restoration": 4,
-    "Microbiome & disease": 4,
-    "Social & economic": 3,
-    "Genetics & genomics": 3,
-    "Biogeochemistry": 2
+    "Social & economic": 4,
+    "Biogeochemistry": 3,
+    "Pollution & contaminants": 3,
+    "Restoration": 3,
+    "Genetics & genomics": 3
   },
   "publisher_counts": {
-    "European Organization for Nuclear Research": 10,
     "Other / independent": 8,
-    "Elsevier": 4,
+    "Elsevier": 5,
+    "European Organization for Nuclear Research": 5,
+    "Multidisciplinary Digital Publishing Institute": 3,
     "Springer Nature": 2,
-    "Figshare (United Kingdom)": 2,
-    "Multidisciplinary Digital Publishing Institute": 2,
     "MDPI": 1,
+    "University of Hong Kong": 1,
+    "UNSW Sydney": 1,
     "Civiliza Publishing": 1,
     "Wiley": 1,
     "Edith Cowan University": 1,
-    "UNESCO": 1,
-    "PNAS / NAS": 1
+    "UNESCO": 1
   },
   "top_papers": [
     {
-      "uid": "10.1016/j.ecss.2026.110456",
-      "title": "Isotopic niches of herbivorous fishes and juvenile green turtles off Cyprus, Eastern Mediterranean",
+      "uid": "10.3390/d18120788",
+      "title": "Microbial Communities and Macrobenthic Functional Traits Across Tidal Gradients in Eelgrass (Zostera marina) Meadows",
       "authors": [
-        "Luís Cardona",
-        "Alessandra Cani",
-        "Emily Nikolaidi",
-        "Angela Mastrogiacomo",
-        "Simon Demetropoulos"
+        "Lan Wang",
+        "Wei Zhao",
+        "Sichao Pu",
+        "Yinhuan Qiao",
+        "Hongyong Zhang",
+        "Shaochun Xu"
       ],
-      "journal": "Estuarine Coastal and Shelf Science",
-      "publisher_group": "Elsevier",
-      "published_date": "2026-12-08",
-      "first_seen": "2026-12-12",
+      "journal": "Diversity",
+      "publisher_group": "MDPI",
+      "published_date": "2026-12-15",
+      "first_seen": "2026-12-16",
       "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1016/j.ecss.2026.110456",
+      "url": "https://doi.org/10.3390/d18120788",
       "themes": [
         "Biodiversity & ecology",
-        "Climate & heat",
-        "Fisheries & fauna"
+        "Blue carbon",
+        "Conservation & management",
+        "Microbiome & disease",
+        "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.24431/rw1kajh",
+      "title": "Zostera marina (eelgrass) shoot density in Kachemak Bay, Alaska, 2012-2026",
+      "authors": [
+        "Katrin B Iken",
+        "Brenda Konar"
+      ],
+      "journal": "Axiom Data Science",
+      "publisher_group": "Other / independent",
+      "published_date": "2026-12-14",
+      "first_seen": "2026-12-16",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.24431/rw1kajh",
+      "themes": [
+        "General seagrass science"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -89,6 +112,50 @@
       "why_it_matters": ""
     },
     {
+      "uid": "10.26190/unsworks/32970",
+      "title": "Eco-moorings: Tools for restoration and a greener future",
+      "authors": [
+        "Madelaine Langley"
+      ],
+      "journal": "UNSWorks (UNSW Sydney)",
+      "publisher_group": "UNSW Sydney",
+      "published_date": "2026-12-11",
+      "first_seen": "2026-12-16",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.26190/unsworks/32970",
+      "themes": [
+        "Restoration",
+        "Fisheries & fauna",
+        "Biodiversity & ecology",
+        "Social & economic"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.3390/rs18244315",
+      "title": "Unmanned Aerial Vehicle Multispectral Imagery and Machine Learning Reveal Seasonal Dynamics and Salt Marsh Decline in Vegetated Coastal Habitats",
+      "authors": [
+        "Sergio Obrador",
+        "Gabriel Navarro",
+        "Roc Xanxo Prilló",
+        "Carmen B. de los Santos",
+        "Alejandro Román"
+      ],
+      "journal": "Remote Sensing",
+      "publisher_group": "Multidisciplinary Digital Publishing Institute",
+      "published_date": "2026-12-13",
+      "first_seen": "2026-12-16",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.3390/rs18244315",
+      "themes": [
+        "Mapping & remote sensing",
+        "Conservation & management"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
       "uid": "10.70102/aeef/v4i4/af260414",
       "title": "Seasonal Variation in Seagrass Epiphyte Communities and their Contribution to Coastal Primary Productivity",
       "authors": [
@@ -117,7 +184,9 @@
       "authors": [
         "Vitaly S. Dernov",
         "G.G. Kovalenko",
-        "V.S. Dernov"
+        "V.S. Dernov",
+        "V. Dernov",
+        "G. G. Kovalenko"
       ],
       "journal": "Ukrainian Botanical Journal",
       "publisher_group": "PNAS / NAS",
@@ -127,6 +196,38 @@
       "url": "https://doi.org/10.15407/ukrbotj83.06.467",
       "themes": [
         "Fisheries & fauna"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.1016/j.marpolbul.2026.120720",
+      "title": "Effect of nutrient loads on seagrass meadows and intricate biogeochemical interactions in a bivalve-populated estuary.",
+      "authors": [
+        "Deb S",
+        "Guyondet T",
+        "Coffin MRS",
+        "Barrell J",
+        "van den Heuvel MR",
+        "Saswati Deb",
+        "Thomas Guyondet",
+        "Michael R.S. Coffin",
+        "Jeffrey Barrell",
+        "Michael R. van den Heuvel"
+      ],
+      "journal": "Marine pollution bulletin",
+      "publisher_group": "Elsevier",
+      "published_date": "2026-12-14",
+      "first_seen": "2026-12-16",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120720",
+      "themes": [
+        "Biodiversity & ecology",
+        "Biogeochemistry",
+        "Conservation & management",
+        "Physiology & productivity",
+        "Pollution & contaminants",
+        "Water quality & nutrients"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -164,97 +265,6 @@
       "url": "https://doi.org/10.6084/m9.figshare.35271868",
       "themes": [
         "Physiology & productivity"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.6084/m9.figshare.35249773.v1",
-      "title": "Data_Tight coupling of photosynthetic impairment and membrane failure defines acute heat tolerance in the intertidal seagrass Halophila ovalis",
-      "authors": [
-        "Chanaka Premarathne"
-      ],
-      "journal": "Figshare",
-      "publisher_group": "Figshare (United Kingdom)",
-      "published_date": "2026-12-08",
-      "first_seen": "2026-12-09",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.6084/m9.figshare.35249773.v1",
-      "themes": [
-        "Physiology & productivity"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.57760/sciencedb.cjae.000gh",
-      "title": "Sedimentary organic carbon data from the Halophila beccarii seagrass bed in Maowei Sea",
-      "authors": [
-        "Qiu Siting",
-        "邱广龙"
-      ],
-      "journal": "ScienceDB",
-      "publisher_group": "Other / independent",
-      "published_date": "2026-12-07",
-      "first_seen": "2026-12-10",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.57760/sciencedb.cjae.000gh",
-      "themes": [
-        "Water quality & nutrients"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.1016/j.geoderma.2026.118168",
-      "title": "Marine thermal stress alters detrital and microbial processes supporting seagrass blue carbon storage",
-      "authors": [
-        "Zhaxi Suonan",
-        "Hae-Sik Jeong",
-        "Eunhye Jo",
-        "Seung Hyeon Kim",
-        "Ki Young Kim",
-        "Fei Zhang",
-        "Kun-Seop Lee",
-        "Kun‐Seop Lee"
-      ],
-      "journal": "Geoderma",
-      "publisher_group": "Elsevier",
-      "published_date": "2027-01-01",
-      "first_seen": "2026-12-12",
-      "discovery_type": "recently_indexed",
-      "url": "https://doi.org/10.1016/j.geoderma.2026.118168",
-      "themes": [
-        "Biodiversity & ecology",
-        "Blue carbon",
-        "Climate & heat",
-        "Microbiome & disease"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.25958/btvw-2k55",
-      "title": "Local context and thermal extremes shape long-term seagrass trajectories",
-      "authors": [
-        "Chanelle L. Webster",
-        "Kathryn McMahon",
-        "Ebenezer Afrifa‐Yamoah",
-        "Nicole E. Said",
-        "Belinda C. Martin",
-        "Claire L. Ross",
-        "Renae K. Hovey",
-        "Simone Strydom"
-      ],
-      "journal": "Research Online (Edith Cowan University)",
-      "publisher_group": "Edith Cowan University",
-      "published_date": "2026-12-11",
-      "first_seen": "2026-12-12",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.25958/btvw-2k55",
-      "themes": [
-        "Climate & heat",
-        "Conservation & management"
       ],
       "ai_summary": "",
       "why_it_matters": ""
