@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-16T01:12:43+00:00",
+  "generated_at": "2026-12-16T15:58:58+00:00",
   "window_days": 7,
-  "new_papers": 35,
-  "newly_discovered": 166,
+  "new_papers": 45,
+  "newly_discovered": 206,
   "theme_counts": {
-    "Conservation & management": 13,
-    "Biodiversity & ecology": 11,
-    "Water quality & nutrients": 10,
-    "Climate & heat": 9,
-    "Fisheries & fauna": 9,
-    "Physiology & productivity": 8,
-    "Microbiome & disease": 5,
+    "Conservation & management": 16,
+    "Biodiversity & ecology": 15,
+    "Fisheries & fauna": 12,
+    "Water quality & nutrients": 12,
+    "Climate & heat": 11,
+    "Physiology & productivity": 10,
+    "General seagrass science": 7,
+    "Restoration": 6,
+    "Microbiome & disease": 6,
+    "Social & economic": 5,
     "Mapping & remote sensing": 5,
+    "Biogeochemistry": 4,
     "Blue carbon": 4,
-    "General seagrass science": 4,
-    "Social & economic": 4,
-    "Biogeochemistry": 3,
     "Pollution & contaminants": 3,
-    "Restoration": 3,
     "Genetics & genomics": 3
   },
   "publisher_counts": {
+    "European Organization for Nuclear Research": 9,
     "Other / independent": 8,
     "Elsevier": 5,
-    "European Organization for Nuclear Research": 5,
-    "Multidisciplinary Digital Publishing Institute": 3,
-    "Springer Nature": 2,
-    "MDPI": 1,
+    "Multidisciplinary Digital Publishing Institute": 4,
+    "Wiley": 3,
+    "Springer Nature": 3,
+    "Inter-Research": 2,
+    "Universitas Sam Ratulangi": 1,
+    "Taylor & Francis": 1,
     "University of Hong Kong": 1,
     "UNSW Sydney": 1,
-    "Civiliza Publishing": 1,
-    "Wiley": 1,
-    "Edith Cowan University": 1,
-    "UNESCO": 1
+    "Civiliza Publishing": 1
   },
   "top_papers": [
     {
@@ -47,7 +47,7 @@
         "Shaochun Xu"
       ],
       "journal": "Diversity",
-      "publisher_group": "MDPI",
+      "publisher_group": "Multidisciplinary Digital Publishing Institute",
       "published_date": "2026-12-15",
       "first_seen": "2026-12-16",
       "discovery_type": "new_publication",
@@ -124,9 +124,9 @@
       "discovery_type": "new_publication",
       "url": "https://doi.org/10.26190/unsworks/32970",
       "themes": [
-        "Restoration",
-        "Fisheries & fauna",
         "Biodiversity & ecology",
+        "Fisheries & fauna",
+        "Restoration",
         "Social & economic"
       ],
       "ai_summary": "",
@@ -149,8 +149,32 @@
       "discovery_type": "new_publication",
       "url": "https://doi.org/10.3390/rs18244315",
       "themes": [
-        "Mapping & remote sensing",
-        "Conservation & management"
+        "Conservation & management",
+        "Mapping & remote sensing"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.1111/1365-2664.70712",
+      "title": "Artificial substrates: A novel management tool for overgrazed seagrass meadows",
+      "authors": [
+        "Alkinoos Constantinides",
+        "Isis G. Martínez López",
+        "Marieke M. van Katwijk",
+        "Brigitta I. van Tussenbroek"
+      ],
+      "journal": "Journal of Applied Ecology",
+      "publisher_group": "Wiley",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.1111/1365-2664.70712",
+      "themes": [
+        "Conservation & management",
+        "Fisheries & fauna",
+        "Physiology & productivity",
+        "Restoration"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -201,6 +225,27 @@
       "why_it_matters": ""
     },
     {
+      "uid": "10.1007/s41208-026-01307-w",
+      "title": "Leaf Litter Decomposition Rates of Enhalus acoroides and Thalassia hemprichii at Tanjung Tiram and Halong Beach, Inner Ambon Bay, Indonesia",
+      "authors": [
+        "Krisye Pasanea",
+        "Rahman Rahman",
+        "Junita Supusepa",
+        "Sophia Nonamanis Margaretha Fendjalang"
+      ],
+      "journal": "Thalassas: An International Journal of Marine Sciences",
+      "publisher_group": "Springer Nature",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.1007/s41208-026-01307-w",
+      "themes": [
+        "General seagrass science"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
       "uid": "10.1016/j.marpolbul.2026.120720",
       "title": "Effect of nutrient loads on seagrass meadows and intricate biogeochemical interactions in a bivalve-populated estuary.",
       "authors": [
@@ -213,7 +258,12 @@
         "Thomas Guyondet",
         "Michael R.S. Coffin",
         "Jeffrey Barrell",
-        "Michael R. van den Heuvel"
+        "Michael R. van den Heuvel",
+        "S. Deb",
+        "T. Guyondet",
+        "Michael R. S. Coffin",
+        "J. Barrell",
+        "M. van den Heuvel"
       ],
       "journal": "Marine pollution bulletin",
       "publisher_group": "Elsevier",
@@ -228,43 +278,6 @@
         "Physiology & productivity",
         "Pollution & contaminants",
         "Water quality & nutrients"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.17632/g37wdzrctt",
-      "title": "Photophysiological responses of the seagrass Ruppia maritima to crude oil water accommodated fraction exposure: A comparison between naïve and chronically exposed populations",
-      "authors": [
-        "Nicholas Culligan"
-      ],
-      "journal": "Mendeley Data",
-      "publisher_group": "Other / independent",
-      "published_date": "2026-12-11",
-      "first_seen": "2026-12-12",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.17632/g37wdzrctt",
-      "themes": [
-        "Physiology & productivity"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.6084/m9.figshare.35271868",
-      "title": "Tight coupling of photosynthetic impairment and membrane failure defines acute heat tolerance in the intertidal seagrass Halophila ovalis",
-      "authors": [
-        "Chanaka Premarathne",
-        "University of Hong Kong"
-      ],
-      "journal": "Figshare",
-      "publisher_group": "Figshare (United Kingdom)",
-      "published_date": "2026-12-10",
-      "first_seen": "2026-12-11",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.6084/m9.figshare.35271868",
-      "themes": [
-        "Physiology & productivity"
       ],
       "ai_summary": "",
       "why_it_matters": ""
