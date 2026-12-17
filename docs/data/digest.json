@@ -1,40 +1,67 @@
 {
-  "generated_at": "2026-12-16T15:58:58+00:00",
+  "generated_at": "2026-12-17T11:41:35+00:00",
   "window_days": 7,
-  "new_papers": 45,
-  "newly_discovered": 206,
+  "new_papers": 54,
+  "newly_discovered": 217,
   "theme_counts": {
-    "Conservation & management": 16,
-    "Biodiversity & ecology": 15,
-    "Fisheries & fauna": 12,
-    "Water quality & nutrients": 12,
-    "Climate & heat": 11,
-    "Physiology & productivity": 10,
+    "Conservation & management": 20,
+    "Biodiversity & ecology": 18,
+    "Fisheries & fauna": 15,
+    "Water quality & nutrients": 13,
+    "Climate & heat": 13,
+    "Physiology & productivity": 12,
+    "Mapping & remote sensing": 10,
+    "Restoration": 8,
+    "Microbiome & disease": 7,
     "General seagrass science": 7,
-    "Restoration": 6,
-    "Microbiome & disease": 6,
-    "Social & economic": 5,
-    "Mapping & remote sensing": 5,
-    "Biogeochemistry": 4,
+    "Social & economic": 6,
+    "Biogeochemistry": 5,
     "Blue carbon": 4,
-    "Pollution & contaminants": 3,
-    "Genetics & genomics": 3
+    "Genetics & genomics": 4,
+    "Pollution & contaminants": 4
   },
   "publisher_counts": {
-    "European Organization for Nuclear Research": 9,
-    "Other / independent": 8,
-    "Elsevier": 5,
-    "Multidisciplinary Digital Publishing Institute": 4,
-    "Wiley": 3,
+    "European Organization for Nuclear Research": 12,
+    "Other / independent": 10,
+    "Elsevier": 7,
+    "Multidisciplinary Digital Publishing Institute": 5,
     "Springer Nature": 3,
     "Inter-Research": 2,
-    "Universitas Sam Ratulangi": 1,
-    "Taylor & Francis": 1,
-    "University of Hong Kong": 1,
-    "UNSW Sydney": 1,
-    "Civiliza Publishing": 1
+    "Wiley": 2,
+    "Universidad Autónoma de Baja California": 1,
+    "University of Gothenburg": 1,
+    "The University of Western Australia": 1,
+    "Sam Ratulangi University": 1,
+    "Taylor & Francis": 1
   },
   "top_papers": [
+    {
+      "uid": "8847e6e0f97de61e1226",
+      "title": "Perennial Drift Algae on the Swedish Coast- Implications for Seagrass Management",
+      "authors": [
+        "Johan Severinson"
+      ],
+      "journal": "Gothenburg University Publications Electronic Archive (Gothenburg University)",
+      "publisher_group": "University of Gothenburg",
+      "published_date": "2026-12-15",
+      "first_seen": "2026-12-17",
+      "discovery_type": "new_publication",
+      "url": "https://hdl.handle.net/2077/93839",
+      "themes": [
+        "Restoration",
+        "Blue carbon",
+        "Fisheries & fauna",
+        "Biodiversity & ecology",
+        "Mapping & remote sensing",
+        "Water quality & nutrients",
+        "Genetics & genomics",
+        "Physiology & productivity",
+        "Conservation & management",
+        "Biogeochemistry"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
     {
       "uid": "10.3390/d18120788",
       "title": "Microbial Communities and Macrobenthic Functional Traits Across Tidal Gradients in Eelgrass (Zostera marina) Meadows",
@@ -82,36 +109,6 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.1016/j.marpolbul.2026.120706",
-      "title": "Intertidal-subtidal sediment contrasts reveal divergent carbon-stock patterns and organic-matter properties in temperate eelgrass (Zostera marina) meadows.",
-      "authors": [
-        "Li Y",
-        "Wang L",
-        "Xu S",
-        "Jing X",
-        "Yuhuan Li",
-        "Lan Wang",
-        "Shuai Xu",
-        "Xiaoyan Jing",
-        "Shaochun Xu",
-        "Yu-Huan Li",
-        "Shao-Chun Xu",
-        "Xiao-Yan Jing"
-      ],
-      "journal": "Marine pollution bulletin",
-      "publisher_group": "Elsevier",
-      "published_date": "2026-12-09",
-      "first_seen": "2026-12-10",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1016/j.marpolbul.2026.120706",
-      "themes": [
-        "Blue carbon",
-        "General seagrass science"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
       "uid": "10.26190/unsworks/32970",
       "title": "Eco-moorings: Tools for restoration and a greener future",
       "authors": [
@@ -133,6 +130,26 @@
       "why_it_matters": ""
     },
     {
+      "uid": "10.5281/zenodo.25274404",
+      "title": "GC–MS-Based Phytochemical Characterisation and Evaluation of Antioxidant and Anti-Inflammatory Potential of Cymodocea serrulata",
+      "authors": [
+        "Ganapathy Vishnuram",
+        "Ramamoorthy Purushothaman",
+        "T. Ramanathan"
+      ],
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher_group": "European Organization for Nuclear Research",
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.5281/zenodo.25274404",
+      "themes": [
+        "Social & economic"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
       "uid": "10.3390/rs18244315",
       "title": "Unmanned Aerial Vehicle Multispectral Imagery and Machine Learning Reveal Seasonal Dynamics and Salt Marsh Decline in Vegetated Coastal Habitats",
       "authors": [
@@ -140,7 +157,9 @@
         "Gabriel Navarro",
         "Roc Xanxo Prilló",
         "Carmen B. de los Santos",
-        "Alejandro Román"
+        "Alejandro Román",
+        "C. B. de los Santos",
+        "A. Román"
       ],
       "journal": "Remote Sensing",
       "publisher_group": "Multidisciplinary Digital Publishing Institute",
@@ -156,25 +175,39 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.1111/1365-2664.70712",
-      "title": "Artificial substrates: A novel management tool for overgrazed seagrass meadows",
+      "uid": "10.1080/14786419.2026.2778151",
+      "title": "Pyranonigrins A and S from a seagrass-associated Aspergillus niger: antibacterial screening and in silico prioritisation of cancer-associated targets",
       "authors": [
-        "Alkinoos Constantinides",
-        "Isis G. Martínez López",
-        "Marieke M. van Katwijk",
-        "Brigitta I. van Tussenbroek"
+        "Robert Antonius Bara",
+        "Fitje Losung",
+        "R. E. P. Mangindaan",
+        "Jimmy Posangi",
+        "Stefan Kehraus",
+        "Ekaterina Egereva",
+        "Gabriele Maria König",
+        "Robert A. Bara",
+        "Gabriele M. König",
+        "Bara RA",
+        "Losung F",
+        "Mangindaan REP",
+        "Posangi J",
+        "Kehraus S",
+        "Egereva E",
+        "König GM",
+        "R. Bara",
+        "J. Posangi",
+        "S. Kehraus",
+        "E. Egereva",
+        "G. König"
       ],
-      "journal": "Journal of Applied Ecology",
-      "publisher_group": "Wiley",
-      "published_date": "2026-12-16",
+      "journal": "Natural Product Research",
+      "publisher_group": "Taylor & Francis",
+      "published_date": "2026-12-15",
       "first_seen": "2026-12-16",
       "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1111/1365-2664.70712",
+      "url": "https://doi.org/10.1080/14786419.2026.2778151",
       "themes": [
-        "Conservation & management",
-        "Fisheries & fauna",
-        "Physiology & productivity",
-        "Restoration"
+        "Microbiome & disease"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -203,37 +236,18 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.15407/ukrbotj83.06.467",
-      "title": "Indirect evidence of the presence of seagrass meadows in the Priabonian (Eocene, Palaeogene) palaeobasin of central Ukraine",
-      "authors": [
-        "Vitaly S. Dernov",
-        "G.G. Kovalenko",
-        "V.S. Dernov",
-        "V. Dernov",
-        "G. G. Kovalenko"
-      ],
-      "journal": "Ukrainian Botanical Journal",
-      "publisher_group": "PNAS / NAS",
-      "published_date": "2026-12-09",
-      "first_seen": "2026-12-11",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.15407/ukrbotj83.06.467",
-      "themes": [
-        "Fisheries & fauna"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
       "uid": "10.1007/s41208-026-01307-w",
       "title": "Leaf Litter Decomposition Rates of Enhalus acoroides and Thalassia hemprichii at Tanjung Tiram and Halong Beach, Inner Ambon Bay, Indonesia",
       "authors": [
         "Krisye Pasanea",
         "Rahman Rahman",
         "Junita Supusepa",
-        "Sophia Nonamanis Margaretha Fendjalang"
+        "Sophia N. M. Fendjalang",
+        "Sophia Nonamanis Margaretha Fendjalang",
+        "J. Supusepa",
+        "S. Fendjalang"
       ],
-      "journal": "Thalassas: An International Journal of Marine Sciences",
+      "journal": "Thalassas An International Journal of Marine Sciences",
       "publisher_group": "Springer Nature",
       "published_date": "2026-12-16",
       "first_seen": "2026-12-16",
