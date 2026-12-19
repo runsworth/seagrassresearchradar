@@ -1,40 +1,61 @@
 {
-  "generated_at": "2026-12-18T11:19:47+00:00",
+  "generated_at": "2026-12-19T10:46:51+00:00",
   "window_days": 7,
-  "new_papers": 50,
-  "newly_discovered": 282,
+  "new_papers": 53,
+  "newly_discovered": 287,
   "theme_counts": {
-    "Conservation & management": 21,
+    "Conservation & management": 22,
     "Biodiversity & ecology": 17,
-    "Fisheries & fauna": 15,
-    "Climate & heat": 13,
-    "Physiology & productivity": 11,
-    "Restoration": 10,
-    "Mapping & remote sensing": 10,
+    "Physiology & productivity": 15,
+    "Restoration": 13,
+    "Fisheries & fauna": 12,
+    "Mapping & remote sensing": 11,
     "Water quality & nutrients": 10,
+    "Climate & heat": 10,
+    "General seagrass science": 7,
     "Social & economic": 6,
-    "General seagrass science": 6,
-    "Microbiome & disease": 5,
+    "Microbiome & disease": 6,
+    "Pollution & contaminants": 5,
+    "Blue carbon": 5,
     "Biogeochemistry": 4,
-    "Blue carbon": 4,
-    "Pollution & contaminants": 4,
-    "Genetics & genomics": 2
+    "Genetics & genomics": 3
   },
   "publisher_counts": {
-    "European Organization for Nuclear Research": 12,
-    "Other / independent": 9,
-    "Elsevier": 6,
+    "European Organization for Nuclear Research": 11,
+    "Elsevier": 9,
+    "Other / independent": 8,
     "Multidisciplinary Digital Publishing Institute": 4,
-    "Springer Nature": 3,
+    "Sam Ratulangi University": 2,
+    "Leibniz Institute DSMZ – German Collection of Microorganisms and Cell Cultures": 2,
+    "Springer Nature": 2,
     "Wiley": 2,
-    "Association for Computing Machinery": 1,
-    "National Technical University of Athens": 1,
-    "Universidad Autónoma de Baja California": 1,
-    "University of Gothenburg": 1,
-    "The University of Western Australia": 1,
-    "Sam Ratulangi University": 1
+    "Lancaster University": 1,
+    "The University of Queensland": 1,
+    "Canadian Science Publishing": 1,
+    "Association for Computing Machinery": 1
   },
   "top_papers": [
+    {
+      "uid": "10.17635/lancaster/thesis/3515",
+      "title": "Environmental Leaf Level Responses of Zostera marina to Elevated Nutrients",
+      "authors": [
+        "Izzy Elton"
+      ],
+      "journal": "Lancaster EPrints (Lancaster University)",
+      "publisher_group": "Lancaster University",
+      "published_date": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.17635/lancaster/thesis/3515",
+      "themes": [
+        "Blue carbon",
+        "Biodiversity & ecology",
+        "Water quality & nutrients",
+        "Physiology & productivity"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
     {
       "uid": "8847e6e0f97de61e1226",
       "title": "Perennial Drift Algae on the Swedish Coast- Implications for Seagrass Management",
@@ -104,27 +125,6 @@
       "url": "https://doi.org/10.24431/rw1kajh",
       "themes": [
         "General seagrass science"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.26190/unsworks/32970",
-      "title": "Eco-moorings: Tools for restoration and a greener future",
-      "authors": [
-        "Madelaine Langley"
-      ],
-      "journal": "UNSWorks (UNSW Sydney)",
-      "publisher_group": "UNSW Sydney",
-      "published_date": "2026-12-11",
-      "first_seen": "2026-12-16",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.26190/unsworks/32970",
-      "themes": [
-        "Biodiversity & ecology",
-        "Fisheries & fauna",
-        "Restoration",
-        "Social & economic"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -236,6 +236,28 @@
       "why_it_matters": ""
     },
     {
+      "uid": "10.35800/jip.v14i2.69100",
+      "title": "Calibrated Organochlorine Pesticide Response in the Green Alga Ulva lactuca and the Seagrass Enhalus acoroides by Exposure Duration: Preliminary Data",
+      "authors": [
+        "Sipriana Siana Tumembouw",
+        "Hariyani Sambali",
+        "Diane Joula Kusen",
+        "Sipriana S. Tumembouw",
+        "Diane J. Kusen"
+      ],
+      "journal": "JURNAL ILMIAH PLATAX",
+      "publisher_group": "Sam Ratulangi University",
+      "published_date": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.35800/jip.v14i2.69100",
+      "themes": [
+        "Pollution & contaminants"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
       "uid": "10.1007/s41208-026-01307-w",
       "title": "Leaf Litter Decomposition Rates of Enhalus acoroides and Thalassia hemprichii at Tanjung Tiram and Halong Beach, Inner Ambon Bay, Indonesia",
       "authors": [
@@ -255,43 +277,6 @@
       "url": "https://doi.org/10.1007/s41208-026-01307-w",
       "themes": [
         "General seagrass science"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.1016/j.marpolbul.2026.120720",
-      "title": "Effect of nutrient loads on seagrass meadows and intricate biogeochemical interactions in a bivalve-populated estuary.",
-      "authors": [
-        "Deb S",
-        "Guyondet T",
-        "Coffin MRS",
-        "Barrell J",
-        "van den Heuvel MR",
-        "Saswati Deb",
-        "Thomas Guyondet",
-        "Michael R.S. Coffin",
-        "Jeffrey Barrell",
-        "Michael R. van den Heuvel",
-        "S. Deb",
-        "T. Guyondet",
-        "Michael R. S. Coffin",
-        "J. Barrell",
-        "M. van den Heuvel"
-      ],
-      "journal": "Marine pollution bulletin",
-      "publisher_group": "Elsevier",
-      "published_date": "2026-12-14",
-      "first_seen": "2026-12-16",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1016/j.marpolbul.2026.120720",
-      "themes": [
-        "Biodiversity & ecology",
-        "Biogeochemistry",
-        "Conservation & management",
-        "Physiology & productivity",
-        "Pollution & contaminants",
-        "Water quality & nutrients"
       ],
       "ai_summary": "",
       "why_it_matters": ""
