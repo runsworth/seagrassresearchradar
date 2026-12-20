@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-19T10:46:51+00:00",
+  "generated_at": "2026-12-20T10:50:54+00:00",
   "window_days": 7,
-  "new_papers": 53,
-  "newly_discovered": 287,
+  "new_papers": 57,
+  "newly_discovered": 295,
   "theme_counts": {
-    "Conservation & management": 22,
-    "Biodiversity & ecology": 17,
+    "Conservation & management": 23,
+    "Biodiversity & ecology": 16,
     "Physiology & productivity": 15,
-    "Restoration": 13,
-    "Fisheries & fauna": 12,
-    "Mapping & remote sensing": 11,
+    "Mapping & remote sensing": 13,
+    "Restoration": 12,
+    "Fisheries & fauna": 11,
     "Water quality & nutrients": 10,
     "Climate & heat": 10,
-    "General seagrass science": 7,
-    "Social & economic": 6,
+    "General seagrass science": 8,
+    "Blue carbon": 7,
     "Microbiome & disease": 6,
+    "Social & economic": 5,
     "Pollution & contaminants": 5,
-    "Blue carbon": 5,
     "Biogeochemistry": 4,
     "Genetics & genomics": 3
   },
   "publisher_counts": {
-    "European Organization for Nuclear Research": 11,
+    "European Organization for Nuclear Research": 13,
+    "Other / independent": 9,
     "Elsevier": 9,
-    "Other / independent": 8,
     "Multidisciplinary Digital Publishing Institute": 4,
+    "Springer Nature": 3,
+    "Leibniz Institute DSMZ – German Collection of Microorganisms and Cell Cultures": 3,
+    "Taylor & Francis": 2,
     "Sam Ratulangi University": 2,
-    "Leibniz Institute DSMZ – German Collection of Microorganisms and Cell Cultures": 2,
-    "Springer Nature": 2,
-    "Wiley": 2,
     "Lancaster University": 1,
     "The University of Queensland": 1,
     "Canadian Science Publishing": 1,
@@ -48,10 +48,38 @@
       "discovery_type": "new_publication",
       "url": "https://doi.org/10.17635/lancaster/thesis/3515",
       "themes": [
-        "Blue carbon",
         "Biodiversity & ecology",
-        "Water quality & nutrients",
-        "Physiology & productivity"
+        "Blue carbon",
+        "Physiology & productivity",
+        "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.5281/zenodo.25417286",
+      "title": "Lista preliminar de pontos de ocorrência de fanerógamas marinhas (gramas marinhas; seagrasses) no Brasil",
+      "authors": [
+        "Joel Christopher Creed",
+        "Fernanda Araújo Casares",
+        "Igor Cruz",
+        "Karine Matos Magalhães",
+        "Maria Gardênia Sousa Batista",
+        "Marianna Lanari",
+        "Pablo Riul",
+        "Paulo Antunes Horta",
+        "Rafael Almeida Magris",
+        "Ximena María Constanza Ovando",
+        "Margareth da Silva Copertino"
+      ],
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher_group": "European Organization for Nuclear Research",
+      "published_date": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.5281/zenodo.25417286",
+      "themes": [
+        "General seagrass science"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -92,7 +120,11 @@
         "Sichao Pu",
         "Yinhuan Qiao",
         "Hongyong Zhang",
-        "Shaochun Xu"
+        "Shaochun Xu",
+        "Si-Chao Pu",
+        "Yin-Huan Qiao",
+        "Hong-Yong Zhang",
+        "Shao-Chun Xu"
       ],
       "journal": "Diversity",
       "publisher_group": "Multidisciplinary Digital Publishing Institute",
@@ -253,30 +285,6 @@
       "url": "https://doi.org/10.35800/jip.v14i2.69100",
       "themes": [
         "Pollution & contaminants"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.1007/s41208-026-01307-w",
-      "title": "Leaf Litter Decomposition Rates of Enhalus acoroides and Thalassia hemprichii at Tanjung Tiram and Halong Beach, Inner Ambon Bay, Indonesia",
-      "authors": [
-        "Krisye Pasanea",
-        "Rahman Rahman",
-        "Junita Supusepa",
-        "Sophia N. M. Fendjalang",
-        "Sophia Nonamanis Margaretha Fendjalang",
-        "J. Supusepa",
-        "S. Fendjalang"
-      ],
-      "journal": "Thalassas An International Journal of Marine Sciences",
-      "publisher_group": "Springer Nature",
-      "published_date": "2026-12-16",
-      "first_seen": "2026-12-16",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1007/s41208-026-01307-w",
-      "themes": [
-        "General seagrass science"
       ],
       "ai_summary": "",
       "why_it_matters": ""
