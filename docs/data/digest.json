@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-20T10:50:54+00:00",
+  "generated_at": "2026-12-21T12:59:40+00:00",
   "window_days": 7,
-  "new_papers": 57,
-  "newly_discovered": 295,
+  "new_papers": 56,
+  "newly_discovered": 312,
   "theme_counts": {
-    "Conservation & management": 23,
-    "Biodiversity & ecology": 16,
+    "Conservation & management": 22,
+    "Biodiversity & ecology": 18,
     "Physiology & productivity": 15,
-    "Mapping & remote sensing": 13,
+    "Fisheries & fauna": 13,
+    "Mapping & remote sensing": 12,
     "Restoration": 12,
-    "Fisheries & fauna": 11,
-    "Water quality & nutrients": 10,
-    "Climate & heat": 10,
-    "General seagrass science": 8,
-    "Blue carbon": 7,
+    "Water quality & nutrients": 11,
+    "Climate & heat": 9,
+    "Blue carbon": 8,
+    "General seagrass science": 7,
+    "Biogeochemistry": 6,
     "Microbiome & disease": 6,
     "Social & economic": 5,
     "Pollution & contaminants": 5,
-    "Biogeochemistry": 4,
     "Genetics & genomics": 3
   },
   "publisher_counts": {
-    "European Organization for Nuclear Research": 13,
-    "Other / independent": 9,
+    "European Organization for Nuclear Research": 12,
     "Elsevier": 9,
-    "Multidisciplinary Digital Publishing Institute": 4,
+    "Other / independent": 8,
     "Springer Nature": 3,
     "Leibniz Institute DSMZ – German Collection of Microorganisms and Cell Cultures": 3,
+    "Multidisciplinary Digital Publishing Institute": 3,
     "Taylor & Francis": 2,
     "Sam Ratulangi University": 2,
+    "EDP Sciences": 1,
     "Lancaster University": 1,
     "The University of Queensland": 1,
-    "Canadian Science Publishing": 1,
-    "Association for Computing Machinery": 1
+    "Canadian Science Publishing": 1
   },
   "top_papers": [
     {
@@ -162,6 +162,53 @@
       "why_it_matters": ""
     },
     {
+      "uid": "10.64898/2026.12.15.771850",
+      "title": "Delayed recovery of microscopic biodiversity compared to macroscopic biodiversity in restored seagrass meadow sediments",
+      "authors": [
+        "Katharina Kesy",
+        "Jana Schuster",
+        "Matteo Lattuada",
+        "Anne Bräuer",
+        "Tadhg C. Ó Corcora",
+        "Eduardo Infantes",
+        "Maike Paul",
+        "Boris Schröder",
+        "Angela Stevenson",
+        "Esther Thomsen",
+        "Thorsten B. H. Reusch",
+        "Mia Maria Bengtsson",
+        "Kesy K",
+        "Schuster J",
+        "Lattuada M",
+        "Brauer A",
+        "Ó Corcora T",
+        "Infantes E",
+        "Paul M",
+        "Schröder B",
+        "Stevenson A",
+        "Thomsen E",
+        "Reusch TBH",
+        "Bengtsson MM"
+      ],
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "publisher_group": "openRxiv",
+      "published_date": "2026-12-20",
+      "first_seen": "2026-12-17",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.64898/2026.12.15.771850",
+      "themes": [
+        "Biodiversity & ecology",
+        "Biogeochemistry",
+        "Blue carbon",
+        "Fisheries & fauna",
+        "Microbiome & disease",
+        "Restoration",
+        "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
       "uid": "10.5281/zenodo.25274404",
       "title": "GC–MS-Based Phytochemical Characterisation and Evaluation of Antioxidant and Anti-Inflammatory Potential of Cymodocea serrulata",
       "authors": [
@@ -177,31 +224,6 @@
       "url": "https://doi.org/10.5281/zenodo.25274404",
       "themes": [
         "Social & economic"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.3390/rs18244315",
-      "title": "Unmanned Aerial Vehicle Multispectral Imagery and Machine Learning Reveal Seasonal Dynamics and Salt Marsh Decline in Vegetated Coastal Habitats",
-      "authors": [
-        "Sergio Obrador",
-        "Gabriel Navarro",
-        "Roc Xanxo Prilló",
-        "Carmen B. de los Santos",
-        "Alejandro Román",
-        "C. B. de los Santos",
-        "A. Román"
-      ],
-      "journal": "Remote Sensing",
-      "publisher_group": "Multidisciplinary Digital Publishing Institute",
-      "published_date": "2026-12-13",
-      "first_seen": "2026-12-16",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.3390/rs18244315",
-      "themes": [
-        "Conservation & management",
-        "Mapping & remote sensing"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -275,7 +297,9 @@
         "Hariyani Sambali",
         "Diane Joula Kusen",
         "Sipriana S. Tumembouw",
-        "Diane J. Kusen"
+        "Diane J. Kusen",
+        "H. Sambali",
+        "D. Kusen"
       ],
       "journal": "JURNAL ILMIAH PLATAX",
       "publisher_group": "Sam Ratulangi University",
