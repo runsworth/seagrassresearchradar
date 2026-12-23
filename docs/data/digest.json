@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-22T12:42:55+00:00",
+  "generated_at": "2026-12-23T12:19:33+00:00",
   "window_days": 7,
-  "new_papers": 62,
-  "newly_discovered": 336,
+  "new_papers": 61,
+  "newly_discovered": 358,
   "theme_counts": {
-    "Conservation & management": 22,
+    "Conservation & management": 23,
     "Biodiversity & ecology": 21,
-    "Physiology & productivity": 19,
+    "Physiology & productivity": 16,
     "Restoration": 14,
-    "Fisheries & fauna": 13,
-    "Mapping & remote sensing": 12,
-    "Water quality & nutrients": 11,
-    "Climate & heat": 9,
-    "Blue carbon": 9,
+    "Climate & heat": 13,
+    "Fisheries & fauna": 12,
+    "Social & economic": 11,
+    "Mapping & remote sensing": 11,
+    "Water quality & nutrients": 10,
     "General seagrass science": 8,
+    "Blue carbon": 8,
     "Biogeochemistry": 7,
-    "Social & economic": 6,
-    "Microbiome & disease": 6,
-    "Genetics & genomics": 5,
-    "Pollution & contaminants": 3
+    "Microbiome & disease": 4,
+    "Pollution & contaminants": 3,
+    "Genetics & genomics": 2
   },
   "publisher_counts": {
-    "European Organization for Nuclear Research": 12,
-    "Elsevier": 8,
-    "Other / independent": 6,
+    "European Organization for Nuclear Research": 10,
+    "Coastal Engineering Research Council": 9,
+    "Other / independent": 8,
     "Leibniz Institute DSMZ – German Collection of Microorganisms and Cell Cultures": 6,
-    "Coastal Engineering Research Council": 4,
-    "Springer Nature": 3,
+    "Elsevier": 6,
+    "Springer Nature": 4,
     "EDP Sciences": 2,
-    "Taylor & Francis": 2,
     "Sam Ratulangi University": 2,
+    "Nova Publishers": 1,
+    "Wiley": 1,
     "Cambridge University Press": 1,
-    "International Council for the Exploration of the Sea": 1,
-    "Oxford University Press": 1
+    "International Council for the Exploration of the Sea": 1
   },
   "top_papers": [
     {
@@ -85,33 +85,6 @@
       "why_it_matters": ""
     },
     {
-      "uid": "8847e6e0f97de61e1226",
-      "title": "Perennial Drift Algae on the Swedish Coast- Implications for Seagrass Management",
-      "authors": [
-        "Johan Severinson"
-      ],
-      "journal": "Gothenburg University Publications Electronic Archive (Gothenburg University)",
-      "publisher_group": "University of Gothenburg",
-      "published_date": "2026-12-15",
-      "first_seen": "2026-12-17",
-      "discovery_type": "new_publication",
-      "url": "https://hdl.handle.net/2077/93839",
-      "themes": [
-        "Biodiversity & ecology",
-        "Biogeochemistry",
-        "Blue carbon",
-        "Conservation & management",
-        "Fisheries & fauna",
-        "Genetics & genomics",
-        "Mapping & remote sensing",
-        "Physiology & productivity",
-        "Restoration",
-        "Water quality & nutrients"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
       "uid": "10.9753/icce.v39.waves.98",
       "title": "WAVE ATTENUATION POTENTIAL OF TROPICAL SEAGRASS: LABORATORY STUDY",
       "authors": [
@@ -132,37 +105,6 @@
       "url": "https://doi.org/10.9753/icce.v39.waves.98",
       "themes": [
         "Biodiversity & ecology"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.3390/d18120788",
-      "title": "Microbial Communities and Macrobenthic Functional Traits Across Tidal Gradients in Eelgrass (Zostera marina) Meadows",
-      "authors": [
-        "Lan Wang",
-        "Wei Zhao",
-        "Sichao Pu",
-        "Yinhuan Qiao",
-        "Hongyong Zhang",
-        "Shaochun Xu",
-        "Si-Chao Pu",
-        "Yin-Huan Qiao",
-        "Hong-Yong Zhang",
-        "Shao-Chun Xu"
-      ],
-      "journal": "Diversity",
-      "publisher_group": "Multidisciplinary Digital Publishing Institute",
-      "published_date": "2026-12-15",
-      "first_seen": "2026-12-16",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.3390/d18120788",
-      "themes": [
-        "Biodiversity & ecology",
-        "Blue carbon",
-        "Conservation & management",
-        "Microbiome & disease",
-        "Water quality & nutrients"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -253,6 +195,25 @@
       "why_it_matters": ""
     },
     {
+      "uid": "10.1111/nph.71863",
+      "title": "Brackish specialization and the evolutionary history of seagrasses",
+      "authors": [
+        "Fernando Tuya",
+        "Tuya F"
+      ],
+      "journal": "New Phytologist",
+      "publisher_group": "Wiley",
+      "published_date": "2026-12-21",
+      "first_seen": "2026-12-23",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.1111/nph.71863",
+      "themes": [
+        "General seagrass science"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
       "uid": "10.1051/bioconf/202627302003",
       "title": "Biodiversity and Distribution Patterns of Seagrasses and Macrozoobenthic at Bama Beach, Baluran National Park, East Java",
       "authors": [
@@ -261,7 +222,11 @@
         "Fida Rachmadıartı",
         "Sunu Kuntjoro",
         "Winarsih",
-        "Raharjo"
+        "Raharjo",
+        "Purnomo Tarzan",
+        "Fitrihidajati Herlina",
+        "Rachmadiarti Fida",
+        "Kuntjoro Sunu"
       ],
       "journal": "BIO Web of Conferences",
       "publisher_group": "EDP Sciences",
@@ -270,47 +235,56 @@
       "discovery_type": "new_publication",
       "url": "https://doi.org/10.1051/bioconf/202627302003",
       "themes": [
-        "Climate & heat",
         "Biodiversity & ecology",
+        "Climate & heat",
         "Conservation & management"
       ],
       "ai_summary": "",
       "why_it_matters": ""
     },
     {
-      "uid": "10.1080/14786419.2026.2778151",
-      "title": "Pyranonigrins A and S from a seagrass-associated Aspergillus niger: antibacterial screening and in silico prioritisation of cancer-associated targets",
+      "uid": "10.70102/aeef/v4i4/af260414",
+      "title": "Seasonal Variation in Seagrass Epiphyte Communities and their Contribution to Coastal Primary Productivity",
       "authors": [
-        "Robert Antonius Bara",
-        "Fitje Losung",
-        "R. E. P. Mangindaan",
-        "Jimmy Posangi",
-        "Stefan Kehraus",
-        "Ekaterina Egereva",
-        "Gabriele Maria König",
-        "Robert A. Bara",
-        "Gabriele M. König",
-        "Bara RA",
-        "Losung F",
-        "Mangindaan REP",
-        "Posangi J",
-        "Kehraus S",
-        "Egereva E",
-        "König GM",
-        "R. Bara",
-        "J. Posangi",
-        "S. Kehraus",
-        "E. Egereva",
-        "G. König"
+        "Jonas Keller",
+        "Sophie Wagner"
       ],
-      "journal": "Natural Product Research",
-      "publisher_group": "Taylor & Francis",
-      "published_date": "2026-12-15",
-      "first_seen": "2026-12-16",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1080/14786419.2026.2778151",
+      "journal": "Aquatic Ecosystems and Environmental Frontiers",
+      "publisher_group": "Frontiers",
+      "published_date": "2026-12-30",
+      "first_seen": "2026-11-16",
+      "discovery_type": "recently_indexed",
+      "url": "https://doi.org/10.70102/aeef/v4i4/af260414",
       "themes": [
-        "Microbiome & disease"
+        "Biodiversity & ecology",
+        "Blue carbon",
+        "Climate & heat",
+        "Physiology & productivity",
+        "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.1016/j.marenvres.2026.108663",
+      "title": "Seagrass allelopathy against harmful algae: Mechanisms, environmental relevance, and management implications.",
+      "authors": [
+        "Sha J",
+        "Xu S",
+        "Jingjing Sha",
+        "Shaochun Xu"
+      ],
+      "journal": "Marine environmental research",
+      "publisher_group": "Elsevier",
+      "published_date": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.1016/j.marenvres.2026.108663",
+      "themes": [
+        "Biodiversity & ecology",
+        "Conservation & management",
+        "Microbiome & disease",
+        "Physiology & productivity"
       ],
       "ai_summary": "",
       "why_it_matters": ""
