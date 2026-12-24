@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-23T12:19:33+00:00",
+  "generated_at": "2026-12-24T12:28:44+00:00",
   "window_days": 7,
-  "new_papers": 61,
-  "newly_discovered": 358,
+  "new_papers": 56,
+  "newly_discovered": 288,
   "theme_counts": {
-    "Conservation & management": 23,
-    "Biodiversity & ecology": 21,
-    "Physiology & productivity": 16,
-    "Restoration": 14,
+    "Biodiversity & ecology": 20,
+    "Conservation & management": 20,
+    "Physiology & productivity": 17,
     "Climate & heat": 13,
+    "Restoration": 13,
     "Fisheries & fauna": 12,
-    "Social & economic": 11,
     "Mapping & remote sensing": 11,
-    "Water quality & nutrients": 10,
-    "General seagrass science": 8,
+    "Social & economic": 10,
+    "Water quality & nutrients": 9,
     "Blue carbon": 8,
     "Biogeochemistry": 7,
-    "Microbiome & disease": 4,
-    "Pollution & contaminants": 3,
+    "General seagrass science": 7,
+    "Microbiome & disease": 5,
+    "Pollution & contaminants": 4,
     "Genetics & genomics": 2
   },
   "publisher_counts": {
-    "European Organization for Nuclear Research": 10,
     "Coastal Engineering Research Council": 9,
-    "Other / independent": 8,
+    "Other / independent": 7,
+    "European Organization for Nuclear Research": 7,
     "Leibniz Institute DSMZ – German Collection of Microorganisms and Cell Cultures": 6,
     "Elsevier": 6,
-    "Springer Nature": 4,
+    "Springer Nature": 3,
     "EDP Sciences": 2,
-    "Sam Ratulangi University": 2,
+    "Multidisciplinary Digital Publishing Institute": 1,
+    "Institute for Research and Development, Suan Sunandha Rajabhat University": 1,
     "Nova Publishers": 1,
     "Wiley": 1,
-    "Cambridge University Press": 1,
-    "International Council for the Exploration of the Sea": 1
+    "Cambridge University Press": 1
   },
   "top_papers": [
     {
@@ -175,26 +175,6 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.5281/zenodo.25274404",
-      "title": "GC–MS-Based Phytochemical Characterisation and Evaluation of Antioxidant and Anti-Inflammatory Potential of Cymodocea serrulata",
-      "authors": [
-        "Ganapathy Vishnuram",
-        "Ramamoorthy Purushothaman",
-        "T. Ramanathan"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publisher_group": "European Organization for Nuclear Research",
-      "published_date": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.5281/zenodo.25274404",
-      "themes": [
-        "Social & economic"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
       "uid": "10.1111/nph.71863",
       "title": "Brackish specialization and the evolutionary history of seagrasses",
       "authors": [
@@ -272,7 +252,9 @@
         "Sha J",
         "Xu S",
         "Jingjing Sha",
-        "Shaochun Xu"
+        "Shaochun Xu",
+        "Jing-Jing Sha",
+        "Shao-Chun Xu"
       ],
       "journal": "Marine environmental research",
       "publisher_group": "Elsevier",
@@ -285,6 +267,30 @@
         "Conservation & management",
         "Microbiome & disease",
         "Physiology & productivity"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.35800/jip.v14i2.69100",
+      "title": "Calibrated Organochlorine Pesticide Response in the Green Alga Ulva lactuca and the Seagrass Enhalus acoroides by Exposure Duration: Preliminary Data",
+      "authors": [
+        "Sipriana Siana Tumembouw",
+        "Hariyani Sambali",
+        "Diane Joula Kusen",
+        "Sipriana S. Tumembouw",
+        "Diane J. Kusen",
+        "H. Sambali",
+        "D. Kusen"
+      ],
+      "journal": "JURNAL ILMIAH PLATAX",
+      "publisher_group": "Sam Ratulangi University",
+      "published_date": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.35800/jip.v14i2.69100",
+      "themes": [
+        "Pollution & contaminants"
       ],
       "ai_summary": "",
       "why_it_matters": ""
