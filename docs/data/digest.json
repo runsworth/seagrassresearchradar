@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-24T12:28:44+00:00",
+  "generated_at": "2026-12-25T12:14:15+00:00",
   "window_days": 7,
-  "new_papers": 56,
-  "newly_discovered": 288,
+  "new_papers": 53,
+  "newly_discovered": 256,
   "theme_counts": {
     "Biodiversity & ecology": 20,
     "Conservation & management": 20,
-    "Physiology & productivity": 17,
+    "Physiology & productivity": 14,
     "Climate & heat": 13,
-    "Restoration": 13,
-    "Fisheries & fauna": 12,
-    "Mapping & remote sensing": 11,
+    "Restoration": 12,
+    "Mapping & remote sensing": 10,
+    "Fisheries & fauna": 10,
     "Social & economic": 10,
+    "Blue carbon": 9,
     "Water quality & nutrients": 9,
-    "Blue carbon": 8,
-    "Biogeochemistry": 7,
-    "General seagrass science": 7,
-    "Microbiome & disease": 5,
+    "Biogeochemistry": 8,
+    "Microbiome & disease": 6,
+    "General seagrass science": 6,
     "Pollution & contaminants": 4,
     "Genetics & genomics": 2
   },
   "publisher_counts": {
     "Coastal Engineering Research Council": 9,
-    "Other / independent": 7,
-    "European Organization for Nuclear Research": 7,
-    "Leibniz Institute DSMZ – German Collection of Microorganisms and Cell Cultures": 6,
+    "Other / independent": 6,
     "Elsevier": 6,
+    "European Organization for Nuclear Research": 6,
     "Springer Nature": 3,
+    "Leibniz Institute DSMZ – German Collection of Microorganisms and Cell Cultures": 3,
+    "Wiley": 2,
+    "Frontiers": 2,
     "EDP Sciences": 2,
+    "MyJOVE": 1,
     "Multidisciplinary Digital Publishing Institute": 1,
-    "Institute for Research and Development, Suan Sunandha Rajabhat University": 1,
-    "Nova Publishers": 1,
-    "Wiley": 1,
-    "Cambridge University Press": 1
+    "Institute for Research and Development, Suan Sunandha Rajabhat University": 1
   },
   "top_papers": [
     {
@@ -95,7 +95,12 @@
         "Kian Yew Lim",
         "Harrif Santo",
         "Lei Jiarui",
-        "Li Yuzhu"
+        "Li Yuzhu",
+        "I. Barranco",
+        "Jia-Rui Lei",
+        "Yu-Zhu Li",
+        "K. Lim",
+        "H. Santo"
       ],
       "journal": "Coastal Engineering Proceedings",
       "publisher_group": "Coastal Engineering Research Council",
@@ -246,6 +251,30 @@
       "why_it_matters": ""
     },
     {
+      "uid": "10.3389/fcosc.2026.2081530",
+      "title": "Correction: Lack of local management and limited adaptive capacity are pushing the vulnerable seagrass (Halophila beccarii Aschers.) towards extinction across the Indo-Pacific",
+      "authors": [
+        "Amrit Kumar Mishra",
+        "Cao Van Luong",
+        "Chanaka Premarathne",
+        "Floredel D. Dangan-Galon",
+        "Miguel D. Fortes",
+        "Mohammad Shawkat Hossain",
+        "Juan Diego Gaitan-Espitia"
+      ],
+      "journal": "Frontiers in Conservation Science",
+      "publisher_group": "Frontiers",
+      "published_date": "2026-12-24",
+      "first_seen": "2026-12-24",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.3389/fcosc.2026.2081530",
+      "themes": [
+        "Conservation & management"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
       "uid": "10.1016/j.marenvres.2026.108663",
       "title": "Seagrass allelopathy against harmful algae: Mechanisms, environmental relevance, and management implications.",
       "authors": [
@@ -267,30 +296,6 @@
         "Conservation & management",
         "Microbiome & disease",
         "Physiology & productivity"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.35800/jip.v14i2.69100",
-      "title": "Calibrated Organochlorine Pesticide Response in the Green Alga Ulva lactuca and the Seagrass Enhalus acoroides by Exposure Duration: Preliminary Data",
-      "authors": [
-        "Sipriana Siana Tumembouw",
-        "Hariyani Sambali",
-        "Diane Joula Kusen",
-        "Sipriana S. Tumembouw",
-        "Diane J. Kusen",
-        "H. Sambali",
-        "D. Kusen"
-      ],
-      "journal": "JURNAL ILMIAH PLATAX",
-      "publisher_group": "Sam Ratulangi University",
-      "published_date": "2026-12-19",
-      "first_seen": "2026-12-19",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.35800/jip.v14i2.69100",
-      "themes": [
-        "Pollution & contaminants"
       ],
       "ai_summary": "",
       "why_it_matters": ""
