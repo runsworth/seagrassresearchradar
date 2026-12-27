@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-26T11:41:35+00:00",
+  "generated_at": "2026-12-27T11:48:40+00:00",
   "window_days": 7,
-  "new_papers": 50,
-  "newly_discovered": 164,
+  "new_papers": 48,
+  "newly_discovered": 140,
   "theme_counts": {
-    "Conservation & management": 20,
+    "Conservation & management": 18,
     "Biodiversity & ecology": 17,
     "Climate & heat": 12,
     "Physiology & productivity": 11,
     "Fisheries & fauna": 10,
-    "Mapping & remote sensing": 9,
+    "Water quality & nutrients": 8,
     "Restoration": 8,
-    "Social & economic": 8,
-    "Blue carbon": 7,
     "General seagrass science": 7,
+    "Mapping & remote sensing": 7,
     "Biogeochemistry": 7,
-    "Water quality & nutrients": 7,
+    "Social & economic": 7,
+    "Blue carbon": 6,
     "Microbiome & disease": 6,
-    "Pollution & contaminants": 3,
+    "Pollution & contaminants": 2,
     "Genetics & genomics": 2
   },
   "publisher_counts": {
     "Coastal Engineering Research Council": 9,
-    "European Organization for Nuclear Research": 7,
+    "European Organization for Nuclear Research": 6,
     "Other / independent": 5,
     "Elsevier": 4,
+    "Wiley": 3,
     "Springer Nature": 3,
     "Leibniz Institute DSMZ – German Collection of Microorganisms and Cell Cultures": 3,
-    "Wiley": 2,
     "Frontiers": 2,
     "EDP Sciences": 2,
     "University of Mataram": 1,
@@ -58,34 +58,6 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.5281/zenodo.25417286",
-      "title": "Lista preliminar de pontos de ocorrência de fanerógamas marinhas (gramas marinhas; seagrasses) no Brasil",
-      "authors": [
-        "Joel Christopher Creed",
-        "Fernanda Araújo Casares",
-        "Igor Cruz",
-        "Karine Matos Magalhães",
-        "Maria Gardênia Sousa Batista",
-        "Marianna Lanari",
-        "Pablo Riul",
-        "Paulo Antunes Horta",
-        "Rafael Almeida Magris",
-        "Ximena María Constanza Ovando",
-        "Margareth da Silva Copertino"
-      ],
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publisher_group": "European Organization for Nuclear Research",
-      "published_date": "2026-12-19",
-      "first_seen": "2026-12-20",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.5281/zenodo.25417286",
-      "themes": [
-        "General seagrass science"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
       "uid": "10.9753/icce.v39.waves.98",
       "title": "WAVE ATTENUATION POTENTIAL OF TROPICAL SEAGRASS: LABORATORY STUDY",
       "authors": [
@@ -111,6 +83,25 @@
       "url": "https://doi.org/10.9753/icce.v39.waves.98",
       "themes": [
         "Biodiversity & ecology"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.5281/zenodo.25654715",
+      "title": "Seagrass grid-cell patch dataset from smartphone photographs, Phuket, Thailand",
+      "authors": [
+        "Nonpawit Chonchit",
+        "Jeeharn Mimae"
+      ],
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher_group": "European Organization for Nuclear Research",
+      "published_date": "2026-12-26",
+      "first_seen": "2026-12-27",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.5281/zenodo.25654715",
+      "themes": [
+        "General seagrass science"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -267,7 +258,12 @@
         "Floredel D. Dangan-Galon",
         "Miguel D. Fortes",
         "Mohammad Shawkat Hossain",
-        "Juan Diego Gaitan-Espitia"
+        "Juan Diego Gaitan-Espitia",
+        "A. Mishra",
+        "Floredel Dangan-Galon",
+        "M. Fortes",
+        "M. S. Hossain",
+        "J. Gaitán-Espitía"
       ],
       "journal": "Frontiers in Conservation Science",
       "publisher_group": "Frontiers",
