@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-27T11:48:40+00:00",
+  "generated_at": "2026-12-28T14:18:58+00:00",
   "window_days": 7,
-  "new_papers": 48,
-  "newly_discovered": 140,
+  "new_papers": 49,
+  "newly_discovered": 120,
   "theme_counts": {
     "Conservation & management": 18,
-    "Biodiversity & ecology": 17,
+    "Biodiversity & ecology": 16,
+    "Physiology & productivity": 13,
     "Climate & heat": 12,
-    "Physiology & productivity": 11,
+    "Restoration": 10,
     "Fisheries & fauna": 10,
-    "Water quality & nutrients": 8,
-    "Restoration": 8,
-    "General seagrass science": 7,
+    "Social & economic": 10,
+    "General seagrass science": 8,
+    "Water quality & nutrients": 7,
     "Mapping & remote sensing": 7,
-    "Biogeochemistry": 7,
-    "Social & economic": 7,
     "Blue carbon": 6,
-    "Microbiome & disease": 6,
+    "Microbiome & disease": 5,
+    "Biogeochemistry": 5,
     "Pollution & contaminants": 2,
     "Genetics & genomics": 2
   },
@@ -24,15 +24,15 @@
     "Coastal Engineering Research Council": 9,
     "European Organization for Nuclear Research": 6,
     "Other / independent": 5,
-    "Elsevier": 4,
     "Wiley": 3,
-    "Springer Nature": 3,
+    "Elsevier": 3,
     "Leibniz Institute DSMZ – German Collection of Microorganisms and Cell Cultures": 3,
+    "Universitas Muhammadiyah Sidenreng Rappang": 2,
     "Frontiers": 2,
+    "Springer Nature": 2,
     "EDP Sciences": 2,
-    "University of Mataram": 1,
-    "Figshare (United Kingdom)": 1,
-    "MyJOVE": 1
+    "Universitas OSO": 1,
+    "Taylor & Francis": 1
   },
   "top_papers": [
     {
@@ -125,59 +125,6 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.64898/2026.12.15.771850",
-      "title": "Delayed recovery of microscopic biodiversity compared to macroscopic biodiversity in restored seagrass meadow sediments",
-      "authors": [
-        "Katharina Kesy",
-        "Jana Schuster",
-        "Matteo Lattuada",
-        "Anne Bräuer",
-        "Tadhg C. Ó Corcora",
-        "Eduardo Infantes",
-        "Maike Paul",
-        "Boris Schröder",
-        "Angela Stevenson",
-        "Esther Thomsen",
-        "Thorsten B. H. Reusch",
-        "Mia Maria Bengtsson",
-        "Kesy K",
-        "Schuster J",
-        "Lattuada M",
-        "Brauer A",
-        "Ó Corcora T",
-        "Infantes E",
-        "Paul M",
-        "Schröder B",
-        "Stevenson A",
-        "Thomsen E",
-        "Reusch TBH",
-        "Bengtsson MM",
-        "K. Kesy",
-        "M. Lattuada",
-        "A. Brauer",
-        "Tadhg C. Ó. Corcora",
-        "E. Infantes",
-        "B. Schröder"
-      ],
-      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
-      "publisher_group": "openRxiv",
-      "published_date": "2026-12-20",
-      "first_seen": "2026-12-17",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.64898/2026.12.15.771850",
-      "themes": [
-        "Biodiversity & ecology",
-        "Biogeochemistry",
-        "Blue carbon",
-        "Fisheries & fauna",
-        "Microbiome & disease",
-        "Restoration",
-        "Water quality & nutrients"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
       "uid": "10.1111/nph.71863",
       "title": "Brackish specialization and the evolutionary history of seagrasses",
       "authors": [
@@ -249,6 +196,34 @@
       "why_it_matters": ""
     },
     {
+      "uid": "10.55678/mallomo.v7i1.3350",
+      "title": "Community-Based Seagrass Restoration Through the Application of TERFs Technology in Laikang Village, Takalar",
+      "authors": [
+        "Muhammad yunus",
+        "Sattar Sattar",
+        "Asmidar Asmidar",
+        "Sri Hilda Supayani",
+        "Amelia Khaerunnisa"
+      ],
+      "journal": "MALLOMO: Journal of Community Service",
+      "publisher_group": "Universitas Muhammadiyah Sidenreng Rappang",
+      "published_date": "2026-12-26",
+      "first_seen": "2026-12-28",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.55678/mallomo.v7i1.3350",
+      "themes": [
+        "Restoration",
+        "Blue carbon",
+        "Fisheries & fauna",
+        "Biodiversity & ecology",
+        "Physiology & productivity",
+        "Conservation & management",
+        "Social & economic"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
       "uid": "10.3389/fcosc.2026.2081530",
       "title": "Correction: Lack of local management and limited adaptive capacity are pushing the vulnerable seagrass (Halophila beccarii Aschers.) towards extinction across the Indo-Pacific",
       "authors": [
@@ -278,27 +253,28 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.1016/j.marenvres.2026.108663",
-      "title": "Seagrass allelopathy against harmful algae: Mechanisms, environmental relevance, and management implications.",
+      "uid": "10.17895/ices.pub.35239897",
+      "title": "Theme Session K - Integrative approaches for marine biodiversity assessment",
       "authors": [
-        "Sha J",
-        "Xu S",
-        "Jingjing Sha",
-        "Shaochun Xu",
-        "Jing-Jing Sha",
-        "Shao-Chun Xu"
+        "ICES"
       ],
-      "journal": "Marine environmental research",
-      "publisher_group": "Elsevier",
-      "published_date": "2026-12-20",
-      "first_seen": "2026-12-20",
+      "journal": "International Council for the Exploration of the Sea (ICES)",
+      "publisher_group": "International Council for the Exploration of the Sea",
+      "published_date": "2026-12-21",
+      "first_seen": "2026-12-22",
       "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1016/j.marenvres.2026.108663",
+      "url": "https://doi.org/10.17895/ices.pub.35239897",
       "themes": [
         "Biodiversity & ecology",
+        "Climate & heat",
         "Conservation & management",
-        "Microbiome & disease",
-        "Physiology & productivity"
+        "Fisheries & fauna",
+        "Genetics & genomics",
+        "Mapping & remote sensing",
+        "Physiology & productivity",
+        "Pollution & contaminants",
+        "Social & economic",
+        "Water quality & nutrients"
       ],
       "ai_summary": "",
       "why_it_matters": ""
