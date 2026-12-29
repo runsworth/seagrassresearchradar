@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-28T14:18:58+00:00",
+  "generated_at": "2026-12-29T13:32:28+00:00",
   "sources": {
     "Crossref": {
       "ok": true,
-      "records": 138,
-      "seconds": 156.8
+      "records": 111,
+      "seconds": 200.5
     },
     "OpenAlex": {
       "ok": true,
-      "records": 439,
-      "seconds": 9.7
+      "records": 441,
+      "seconds": 14.5
     },
     "Europe PMC": {
       "ok": true,
-      "records": 227,
-      "seconds": 30.1
+      "records": 218,
+      "seconds": 6.0
     },
     "Semantic Scholar": {
       "ok": true,
-      "records": 650,
-      "seconds": 1.6
+      "records": 0,
+      "seconds": 15.5
     },
     "DOAJ": {
       "ok": true,
-      "records": 515,
-      "seconds": 144.6
+      "records": 513,
+      "seconds": 5.3
     }
   },
-  "paper_count": 6901
+  "paper_count": 6907
 }

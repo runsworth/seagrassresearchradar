@@ -1,38 +1,36 @@
 {
-  "generated_at": "2026-12-28T14:18:58+00:00",
+  "generated_at": "2026-12-29T13:32:28+00:00",
   "window_days": 7,
-  "new_papers": 49,
-  "newly_discovered": 120,
+  "new_papers": 28,
+  "newly_discovered": 104,
   "theme_counts": {
-    "Conservation & management": 18,
-    "Biodiversity & ecology": 16,
-    "Physiology & productivity": 13,
-    "Climate & heat": 12,
-    "Restoration": 10,
-    "Fisheries & fauna": 10,
-    "Social & economic": 10,
-    "General seagrass science": 8,
-    "Water quality & nutrients": 7,
-    "Mapping & remote sensing": 7,
-    "Blue carbon": 6,
-    "Microbiome & disease": 5,
-    "Biogeochemistry": 5,
-    "Pollution & contaminants": 2,
-    "Genetics & genomics": 2
+    "Conservation & management": 9,
+    "Biodiversity & ecology": 9,
+    "Blue carbon": 7,
+    "Physiology & productivity": 7,
+    "Climate & heat": 7,
+    "Microbiome & disease": 6,
+    "Social & economic": 6,
+    "Restoration": 5,
+    "General seagrass science": 5,
+    "Mapping & remote sensing": 4,
+    "Fisheries & fauna": 4,
+    "Water quality & nutrients": 3,
+    "Biogeochemistry": 3
   },
   "publisher_counts": {
-    "Coastal Engineering Research Council": 9,
-    "European Organization for Nuclear Research": 6,
     "Other / independent": 5,
-    "Wiley": 3,
+    "European Organization for Nuclear Research": 5,
     "Elsevier": 3,
-    "Leibniz Institute DSMZ – German Collection of Microorganisms and Cell Cultures": 3,
     "Universitas Muhammadiyah Sidenreng Rappang": 2,
+    "Wiley": 2,
     "Frontiers": 2,
-    "Springer Nature": 2,
-    "EDP Sciences": 2,
+    "Edtech Publishers (OPC) Private Limited": 1,
     "Universitas OSO": 1,
-    "Taylor & Francis": 1
+    "Taylor & Francis": 1,
+    "University of Mataram": 1,
+    "Figshare (United Kingdom)": 1,
+    "MyJOVE": 1
   },
   "top_papers": [
     {
@@ -58,36 +56,6 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.9753/icce.v39.waves.98",
-      "title": "WAVE ATTENUATION POTENTIAL OF TROPICAL SEAGRASS: LABORATORY STUDY",
-      "authors": [
-        "Emily Thong",
-        "Ignacio Barranco",
-        "Jiarui Lei",
-        "Yuzhu Li",
-        "Kian Yew Lim",
-        "Harrif Santo",
-        "Lei Jiarui",
-        "Li Yuzhu",
-        "I. Barranco",
-        "Jia-Rui Lei",
-        "Yu-Zhu Li",
-        "K. Lim",
-        "H. Santo"
-      ],
-      "journal": "Coastal Engineering Proceedings",
-      "publisher_group": "Coastal Engineering Research Council",
-      "published_date": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.9753/icce.v39.waves.98",
-      "themes": [
-        "Biodiversity & ecology"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
       "uid": "10.5281/zenodo.25654715",
       "title": "Seagrass grid-cell patch dataset from smartphone photographs, Phuket, Thailand",
       "authors": [
@@ -107,67 +75,20 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.1017/qpb.2026.10062",
-      "title": "Plants in limbo: the theory of detrital photosynthesis",
+      "uid": "10.5281/zenodo.25717758",
+      "title": "Extraction and Determination of Fisetin from the Sea Grass Halophila ovalis",
       "authors": [
-        "Luka Seamus Wright"
+        "J Sangeetha",
+        "S Asokan"
       ],
-      "journal": "Quantitative Plant Biology",
-      "publisher_group": "Cambridge University Press",
-      "published_date": "2026-12-21",
-      "first_seen": "2026-12-22",
+      "journal": "INTERNATIONAL JOURNAL OF RESEARCH AND ANALYTICAL REVIEWS",
+      "publisher_group": "Other / independent",
+      "published_date": "2026-12-28",
+      "first_seen": "2026-12-29",
       "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1017/qpb.2026.10062",
+      "url": "https://doi.org/10.5281/zenodo.25717758",
       "themes": [
-        "Physiology & productivity"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.1111/nph.71863",
-      "title": "Brackish specialization and the evolutionary history of seagrasses",
-      "authors": [
-        "Fernando Tuya",
-        "Tuya F"
-      ],
-      "journal": "New Phytologist",
-      "publisher_group": "Wiley",
-      "published_date": "2026-12-21",
-      "first_seen": "2026-12-23",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1111/nph.71863",
-      "themes": [
-        "General seagrass science"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.1051/bioconf/202627302003",
-      "title": "Biodiversity and Distribution Patterns of Seagrasses and Macrozoobenthic at Bama Beach, Baluran National Park, East Java",
-      "authors": [
-        "Tarzan Purnomo",
-        "Herlina Fitrihidajati",
-        "Fida Rachmadıartı",
-        "Sunu Kuntjoro",
-        "Winarsih",
-        "Raharjo",
-        "Purnomo Tarzan",
-        "Fitrihidajati Herlina",
-        "Rachmadiarti Fida",
-        "Kuntjoro Sunu"
-      ],
-      "journal": "BIO Web of Conferences",
-      "publisher_group": "EDP Sciences",
-      "published_date": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1051/bioconf/202627302003",
-      "themes": [
-        "Biodiversity & ecology",
-        "Climate & heat",
-        "Conservation & management"
+        "Microbiome & disease"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -212,12 +133,12 @@
       "discovery_type": "new_publication",
       "url": "https://doi.org/10.55678/mallomo.v7i1.3350",
       "themes": [
-        "Restoration",
-        "Blue carbon",
-        "Fisheries & fauna",
         "Biodiversity & ecology",
-        "Physiology & productivity",
+        "Blue carbon",
         "Conservation & management",
+        "Fisheries & fauna",
+        "Physiology & productivity",
+        "Restoration",
         "Social & economic"
       ],
       "ai_summary": "",
@@ -253,28 +174,97 @@
       "why_it_matters": ""
     },
     {
-      "uid": "10.17895/ices.pub.35239897",
-      "title": "Theme Session K - Integrative approaches for marine biodiversity assessment",
+      "uid": "10.1016/j.geoderma.2026.118168",
+      "title": "Marine thermal stress alters detrital and microbial processes supporting seagrass blue carbon storage",
       "authors": [
-        "ICES"
+        "Zhaxi Suonan",
+        "Hae-Sik Jeong",
+        "Eunhye Jo",
+        "Seung Hyeon Kim",
+        "Ki Young Kim",
+        "Fei Zhang",
+        "Kun-Seop Lee",
+        "Kun‐Seop Lee"
       ],
-      "journal": "International Council for the Exploration of the Sea (ICES)",
-      "publisher_group": "International Council for the Exploration of the Sea",
-      "published_date": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.17895/ices.pub.35239897",
+      "journal": "Geoderma",
+      "publisher_group": "Elsevier",
+      "published_date": "2027-01-01",
+      "first_seen": "2026-12-12",
+      "discovery_type": "recently_indexed",
+      "url": "https://doi.org/10.1016/j.geoderma.2026.118168",
       "themes": [
         "Biodiversity & ecology",
+        "Blue carbon",
         "Climate & heat",
-        "Conservation & management",
-        "Fisheries & fauna",
-        "Genetics & genomics",
-        "Mapping & remote sensing",
+        "Microbiome & disease"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.1080/10426507.2026.2778161",
+      "title": "Marine algae-mediated green synthesis of zinc oxide nanoparticles: Advances, mechanisms, and biomedical applications",
+      "authors": [
+        "Janagandhan Palanisamy",
+        "Vinothkumar Suruli Palanichamy",
+        "Kandasamy Chithode Sathashivam",
+        "Ganesan Vellaichamy",
+        "Seshan Gunalan",
+        "Senthilkumar Gnanavadivel Prabhakaran",
+        "Purushoth Prabhu Thiraviam",
+        "Suresh Rathinasamy"
+      ],
+      "journal": "Phosphorus, sulfur, and silicon and the related elements",
+      "publisher_group": "Taylor & Francis",
+      "published_date": "2026-12-26",
+      "first_seen": "2026-12-28",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.1080/10426507.2026.2778161",
+      "themes": [
+        "Microbiome & disease",
         "Physiology & productivity",
-        "Pollution & contaminants",
-        "Social & economic",
+        "Social & economic"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.1002/lno.70598",
+      "title": "Decreased nitrogen storage efficiency in seagrass meadows under moderate nutrient enrichment",
+      "authors": [
+        "Tijs Joling",
+        "Mona A. Andskog",
+        "Naomi S. Wells",
+        "Jack J. Middelburg",
+        "Joanne M. Oakes"
+      ],
+      "journal": "Limnology and Oceanography",
+      "publisher_group": "Wiley",
+      "published_date": "2026-12-26",
+      "first_seen": "2026-12-27",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.1002/lno.70598",
+      "themes": [
         "Water quality & nutrients"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.6084/m9.figshare.35493616",
+      "title": "Enhancing Coastal Resilience in the Arabian Gulf Region: A Review of Nature-based Solutions for the Vulnerable Sandy Coasts",
+      "authors": [
+        "Samah Dib",
+        "Azzam Abu-Rayash"
+      ],
+      "journal": "Figshare",
+      "publisher_group": "Figshare (United Kingdom)",
+      "published_date": "2026-12-25",
+      "first_seen": "2026-12-26",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.6084/m9.figshare.35493616",
+      "themes": [
+        "General seagrass science"
       ],
       "ai_summary": "",
       "why_it_matters": ""
