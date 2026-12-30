@@ -1,36 +1,37 @@
 {
-  "generated_at": "2026-12-29T13:32:28+00:00",
+  "generated_at": "2026-12-30T12:51:10+00:00",
   "window_days": 7,
-  "new_papers": 28,
-  "newly_discovered": 104,
+  "new_papers": 29,
+  "newly_discovered": 91,
   "theme_counts": {
-    "Conservation & management": 9,
     "Biodiversity & ecology": 9,
+    "Conservation & management": 8,
+    "Physiology & productivity": 8,
     "Blue carbon": 7,
-    "Physiology & productivity": 7,
-    "Climate & heat": 7,
     "Microbiome & disease": 6,
-    "Social & economic": 6,
-    "Restoration": 5,
+    "Fisheries & fauna": 5,
     "General seagrass science": 5,
+    "Climate & heat": 5,
+    "Restoration": 5,
+    "Social & economic": 4,
     "Mapping & remote sensing": 4,
-    "Fisheries & fauna": 4,
+    "Biogeochemistry": 3,
     "Water quality & nutrients": 3,
-    "Biogeochemistry": 3
+    "Genetics & genomics": 1
   },
   "publisher_counts": {
-    "Other / independent": 5,
+    "Elsevier": 5,
     "European Organization for Nuclear Research": 5,
-    "Elsevier": 3,
+    "Other / independent": 4,
     "Universitas Muhammadiyah Sidenreng Rappang": 2,
     "Wiley": 2,
     "Frontiers": 2,
+    "Oxford University Press": 1,
+    "Shendi University": 1,
     "Edtech Publishers (OPC) Private Limited": 1,
     "Universitas OSO": 1,
     "Taylor & Francis": 1,
-    "University of Mataram": 1,
-    "Figshare (United Kingdom)": 1,
-    "MyJOVE": 1
+    "University of Mataram": 1
   },
   "top_papers": [
     {
