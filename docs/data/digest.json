@@ -1,37 +1,38 @@
 {
-  "generated_at": "2026-12-30T12:51:10+00:00",
+  "generated_at": "2026-12-31T13:07:51+00:00",
   "window_days": 7,
-  "new_papers": 29,
-  "newly_discovered": 91,
+  "new_papers": 40,
+  "newly_discovered": 106,
   "theme_counts": {
-    "Biodiversity & ecology": 9,
-    "Conservation & management": 8,
-    "Physiology & productivity": 8,
-    "Blue carbon": 7,
+    "Conservation & management": 14,
+    "Physiology & productivity": 10,
+    "Biodiversity & ecology": 10,
+    "Blue carbon": 9,
+    "Climate & heat": 8,
+    "Fisheries & fauna": 8,
+    "Restoration": 7,
     "Microbiome & disease": 6,
-    "Fisheries & fauna": 5,
+    "Social & economic": 6,
+    "Mapping & remote sensing": 5,
     "General seagrass science": 5,
-    "Climate & heat": 5,
-    "Restoration": 5,
-    "Social & economic": 4,
-    "Mapping & remote sensing": 4,
-    "Biogeochemistry": 3,
-    "Water quality & nutrients": 3,
-    "Genetics & genomics": 1
+    "Biogeochemistry": 4,
+    "Water quality & nutrients": 4,
+    "Genetics & genomics": 2,
+    "Pollution & contaminants": 1
   },
   "publisher_counts": {
-    "Elsevier": 5,
-    "European Organization for Nuclear Research": 5,
-    "Other / independent": 4,
+    "European Organization for Nuclear Research": 9,
+    "Other / independent": 5,
+    "Elsevier": 4,
     "Universitas Muhammadiyah Sidenreng Rappang": 2,
     "Wiley": 2,
     "Frontiers": 2,
-    "Oxford University Press": 1,
-    "Shendi University": 1,
-    "Edtech Publishers (OPC) Private Limited": 1,
-    "Universitas OSO": 1,
-    "Taylor & Francis": 1,
-    "University of Mataram": 1
+    "Dr. Yashwant Research Labs Pvt. Ltd.": 1,
+    "Institut Pertanian Bogor": 1,
+    "Badan Kerjasama Pusat Studi Lingkungan se-Indonesia": 1,
+    "American Chemical Society (ACS)": 1,
+    "Nha Trang University": 1,
+    "American Geophysical Union": 1
   },
   "top_papers": [
     {
@@ -52,6 +53,29 @@
       "themes": [
         "Blue carbon",
         "Physiology & productivity"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.25258/ijddt.16.89s.120",
+      "title": "Comparative Evaluation of the Antibacterial and Preservative Potential of Halophila Ovalis and Syringodium Isoetifolium Ethanolic Extracts in Chicken Meat",
+      "authors": [
+        "Nandhini S",
+        "Abishikha S",
+        "Arvind V",
+        "Deena Nisma M",
+        "Revathi K"
+      ],
+      "journal": "International Journal of Drug Delivery Technology",
+      "publisher_group": "Dr. Yashwant Research Labs Pvt. Ltd.",
+      "published_date": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.25258/ijddt.16.89s.120",
+      "themes": [
+        "Microbiome & disease",
+        "Social & economic"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -90,6 +114,51 @@
       "url": "https://doi.org/10.5281/zenodo.25717758",
       "themes": [
         "Microbiome & disease"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.29244/am960573",
+      "title": "Seagrass Cover and Carbon Stocks of Sparse Seagrass Meadows at Labuhan Beach and Tengket Beach, Bangkalan, East Java",
+      "authors": [
+        "Citra Satrya U Dewi",
+        "Mona Bella Sinaga",
+        "Adi Tiya Yanuar",
+        "Fery Kurniawan",
+        "Beginer Subhan"
+      ],
+      "journal": "Jurnal Ilmu dan Teknologi Kelautan Tropis",
+      "publisher_group": "Institut Pertanian Bogor",
+      "published_date": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.29244/am960573",
+      "themes": [
+        "Blue carbon",
+        "Physiology & productivity"
+      ],
+      "ai_summary": "",
+      "why_it_matters": ""
+    },
+    {
+      "uid": "10.36813/jplb.10.3.240-251",
+      "title": "Metadata for blue carbon measurement in Indonesian seagrass ecosystems: a systematic review",
+      "authors": [
+        "Mita Aprilia",
+        "Hefni Effendi",
+        "Prita Ayu Permatasari"
+      ],
+      "journal": "Jurnal Pengelolaan Lingkungan Berkelanjutan (Journal of Environmental Sustainability Management)",
+      "publisher_group": "Badan Kerjasama Pusat Studi Lingkungan se-Indonesia",
+      "published_date": "2026-12-31",
+      "first_seen": "2026-12-31",
+      "discovery_type": "new_publication",
+      "url": "https://doi.org/10.36813/jplb.10.3.240-251",
+      "themes": [
+        "Blue carbon",
+        "Climate & heat",
+        "Conservation & management"
       ],
       "ai_summary": "",
       "why_it_matters": ""
@@ -198,74 +267,6 @@
         "Blue carbon",
         "Climate & heat",
         "Microbiome & disease"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.1080/10426507.2026.2778161",
-      "title": "Marine algae-mediated green synthesis of zinc oxide nanoparticles: Advances, mechanisms, and biomedical applications",
-      "authors": [
-        "Janagandhan Palanisamy",
-        "Vinothkumar Suruli Palanichamy",
-        "Kandasamy Chithode Sathashivam",
-        "Ganesan Vellaichamy",
-        "Seshan Gunalan",
-        "Senthilkumar Gnanavadivel Prabhakaran",
-        "Purushoth Prabhu Thiraviam",
-        "Suresh Rathinasamy"
-      ],
-      "journal": "Phosphorus, sulfur, and silicon and the related elements",
-      "publisher_group": "Taylor & Francis",
-      "published_date": "2026-12-26",
-      "first_seen": "2026-12-28",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1080/10426507.2026.2778161",
-      "themes": [
-        "Microbiome & disease",
-        "Physiology & productivity",
-        "Social & economic"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.1002/lno.70598",
-      "title": "Decreased nitrogen storage efficiency in seagrass meadows under moderate nutrient enrichment",
-      "authors": [
-        "Tijs Joling",
-        "Mona A. Andskog",
-        "Naomi S. Wells",
-        "Jack J. Middelburg",
-        "Joanne M. Oakes"
-      ],
-      "journal": "Limnology and Oceanography",
-      "publisher_group": "Wiley",
-      "published_date": "2026-12-26",
-      "first_seen": "2026-12-27",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.1002/lno.70598",
-      "themes": [
-        "Water quality & nutrients"
-      ],
-      "ai_summary": "",
-      "why_it_matters": ""
-    },
-    {
-      "uid": "10.6084/m9.figshare.35493616",
-      "title": "Enhancing Coastal Resilience in the Arabian Gulf Region: A Review of Nature-based Solutions for the Vulnerable Sandy Coasts",
-      "authors": [
-        "Samah Dib",
-        "Azzam Abu-Rayash"
-      ],
-      "journal": "Figshare",
-      "publisher_group": "Figshare (United Kingdom)",
-      "published_date": "2026-12-25",
-      "first_seen": "2026-12-26",
-      "discovery_type": "new_publication",
-      "url": "https://doi.org/10.6084/m9.figshare.35493616",
-      "themes": [
-        "General seagrass science"
       ],
       "ai_summary": "",
       "why_it_matters": ""
